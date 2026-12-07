@@ -1,0 +1,77 @@
+800a7e10	Shogunate: 
+80010410	 receives an envoy, it seems.
+80010430	 to face a punitive expedition.
+80010448	Britain is courting the anti-shogunate faction.
+80010470	France seems to be courting the shogunate.
+80010498	Britain seems to be arming 
+800104a4	.
+800104c4	France seems to be arming the shogunate.
+800104f0	France has sent instructors to the shogunate.
+80010520	A French loan to the shogunate seems agreed.
+80010548	18%02d, month %2d: Satsuma-Chōshū Alliance
+80010584	Ideological unity was never achieved.
+800105b0	 came to believe in the %s ideology.
+800105d0	 met an untimely death.
+800105e4	Japan was unified under the %s ideology.
+80010600	's dream came to nothing...
+80010614	 was left behind by the times.
+80010680	 and his comrades unified Japan\nunder the %s ideology.
+800106b0	The shogunate weathered its worst crisis.
+800106dc	Thus the Meiji Restoration came to pass.
+800106fc	At last the Tokugawa shogunate has fallen.\nHere the Tokugawa rule of 250 years\ncame to a close.
+80010928	Japan's course is set.
+800a7e34	Shōgun 
+80010940	 speaks.
+80010f40	Others busy
+800a7e48	Threatening
+800a7e40	Attacking
+80010f50	To our shame, we must surrender.
+80010f68	-dono, our domain was attacked.\nThe daimyō and all have surrendered.
+8008715c	 was wiped out.
+800a7e54	Attacker
+80010f9c	: -%d
+800a7e5c	Defender
+800a7e68	Persuading
+8001101c	's rank is now 
+80011028	.
+800a7ea4	Shogunate land: 
+80011038	 troops seem to have entered Musashi.
+800a7ec8	will you spend?
+8001106c	Koku is at its limit.
+80011088	Sympathy is at its limit.
+800110e4	Koku is now %3d.
+800110fc	Sympathy is now %3d.
+80011114	1st Unit cannot be given 
+80011130	more soldiers.
+8001113c	2nd Unit cannot be given 
+80011158	Reinforce the 1st Unit
+800a7ed8	by how many soldiers?
+80011174	Reinforce the 2nd Unit
+80011190	Soldiers are now %4d.
+800111a8	Arms cannot be raised
+800a7ee0	any further.
+800111c4	To raise Arms, how much
+800111e0	will you spend?
+800111ec	Arms are now %3d.
+8001121c	2nd Unit has no men.
+80011204	1st Unit has no men.
+80011250	2nd Unit Training cannot be 
+80011234	1st Unit Training cannot be 
+8001126c	raised any further.
+80011278	Train the 1st Unit?
+80011294	Train the 2nd Unit?
+800112b0	Not enough money and rice.
+800112c4	Training is now %3d.
+800112dc	Run domain government?
+800112f0	Done with internal affairs?
+80011308	Handle appointments?
+8001131c	Done with appointments?
+80011334	Done with domain government?
+8001134c	 Domain: governing
+800a7ee8	Tokugawa
+800a7efc	2nd
+800a7ef8	1st
+800a7ef0	%s Unit
+800a7f00	 Domain
+80011380	-dono, your comrade 
+8001138c	's ideology has changed.

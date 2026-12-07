@@ -1,0 +1,14 @@
+8001e18c	Enjoy your stay.
+8001e250	What shall we play?
+8001e1a0	You're short of money.
+8001e164	Welcome.\nWill you stay the night?
+8001e0c4	Treatment costs %d ryō. Is that\nall right?
+8001e234	What, just browsing?
+8001e1dc	Care to have some fun, sir? Only 30 ryō today.
+8001e11c	Nothing seems wrong with you.
+8001e100	Sorry, you have no money.
+8001e0f4	Take care of yourself.
+8001e264	Mm, playing has filled me with vigour.
+8001e2dc	Same %sside. Cannot attack.
+8001e20c	This is no place for the penniless.
+8001e0ac	Oh? What's the trouble?

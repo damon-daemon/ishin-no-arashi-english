@@ -1,0 +1,141 @@
+help:400:t	Know Your Data
+help:401:t	Know Your Data
+help:401:b	To achieve great ambitions you need more than passion: you need a cool head in sizing up the situation. Now then, let me explain the various kinds of information in "Ishin no Arashi".
+help:401:0	Figure Data
+help:402:t	Figure Data
+help:402:b	Every figure carries a good deal of information. It may bewilder you at first, but once you can read it all, it will surely serve you well in future.\n\nLet me explain it in order.
+help:402:0	Name
+help:403:t	Name
+help:403:b	Many people appear in "Ishin no Arashi". When you meet someone in a town or on the highway, begin by learning the face and the name.
+help:403:0	Rank
+help:404:t	Rank
+help:404:b	There are four ranks. Within your own domain you can persuade a figure up to two ranks above you. Say you are a domain samurai: once a house elder trusts you to 40 or more, you can persuade the lord.\n\nIn another domain, only one rank above you. With 40 or more trust from a councillor you can persuade a house elder; from a house elder, the lord.
+help:404:0	Ideology
+help:405:t	Ideology
+help:405:b	Every figure holds all three ideologies, Sonnō, Kōgi and Sabaku, in combination. They are shown as numbers that total 100, and the one with the highest share is the ideology the figure believes in.
+help:405:0	Sonnō Ideology
+help:405:1	Kōgi Ideology
+help:405:2	Sabaku Ideology
+help:405:3	Vision and Goal
+help:406:t	Vision and Goal
+help:406:b	Vision affects persuasion. Meetings and study can raise it to a maximum of 200.\n\nThere are six kinds of goal, and a figure's goal changes with his Vision.
+help:406:0	Stamina and Spirit
+help:407:t	Stamina and Spirit
+help:407:b	Stamina falls when you travel or attack, but after a night's rest it recovers to its limit. The limit can be raised at a doctor's, an inn or an eatery. When Stamina reaches 0 the figure dies, so take great care.\n\nSpirit is spent on persuasion. It can be restored at an eatery, an inn or the pleasure quarter.
+help:407:0	Learning and Martial
+help:408:t	Learning and Martial
+help:408:b	Learning affects the strength of your persuasion. Study at a school of learning and the like to raise it.\n\nMartial affects the strength of your persuasion and your attacks. Train hard at a fencing dōjō to raise it.
+help:408:0	Money and Local Goods
+help:409:t	Money and Local Goods
+help:409:b	Money is needed on all manner of occasions. You receive an income every month, but the amount differs with your rank. When money runs short, make some by buying and selling local goods.\n\nBuy local goods in a village and sell them in a town. Mind you, you must be shrewd about your profit.
+help:409:0	Domain Info
+help:410:t	Domain Info
+help:410:b	There are 17 great domains across the land. It is wise to study them as a matter of course: who the key figures of each domain are, and how great its military strength.
+help:410:0	Lord, House Elders, Councillors
+help:411:t	Lord, House Elders, Councillors
+help:411:b	Each domain has one lord, up to two house elders and up to three councillors. There is always exactly one lord, but the number of house elders and councillors is not always the same.
+help:411:0	Stance
+help:412:t	Stance
+help:412:b	As with a figure's goal, there are six kinds in all. Who holds the key to a domain's stance differs from domain to domain, so you must judge it carefully.
+help:412:0	Money, Rice and Koku
+help:413:t	Money, Rice and Koku
+help:413:b	In spring and autumn a domain receives an income of money and rice. How much depends on its koku, which can be raised through Domain Government.
+help:413:0	Sympathy and Arms
+help:414:t	Sympathy and Arms
+help:414:b	Sympathy shows how much the people support the domain, and it affects the strength of the domain troops. Arms, needless to say, shows how well armed the troops are, and it too bears on their strength.
+help:414:0	Troop Info
+help:415:t	Troop Info
+help:415:b	If you mean to use domain troops to change another domain's ideology, you had best keep a close eye on the Troop Info.
+help:415:0	Types of Troops
+help:416:t	Types of Troops
+help:416:b	Each domain has a 1st Unit and a 2nd Unit. The 1st Unit's duty is to defend its own domain, so it cannot leave the castle. To attack another domain, use the 2nd Unit.
+help:416:0	Troop Numbers
+help:417:t	Troop Numbers
+help:417:b	How many soldiers there are is, of course, an important factor when troops fight. More is surely better, but do not forget to match them with arms and training.
+help:417:0	Arms, Training, Sympathy
+help:418:t	Arms, Training, Sympathy
+help:418:b	All three matter when troops fight. Arms fall when you fire cannon or add soldiers, so raise them through the military side of Domain Government.\n\nTraining falls when you add soldiers. Drill the troops under the military side of Domain Government to raise it. Sympathy also drops when you add soldiers, but you can raise it through the domestic side of Domain Government.
+help:500:t	Restoration Terms Primer
+help:501:t	Kaientai
+help:501:b	If you are Sakamoto Ryōma, make comrades of Nagaoka Kenkichi, Kondō Chōjirō, Mutsu Munemitsu, Shingū Umanosuke and Ike Kurata, five in all. Then you can form the "Kaientai".\n\nOnce the Kaientai is formed, you rise to the rank of a house elder, and the other members to the rank of a councillor.
+help:501:0	Naval Training Centre
+help:502:t	Naval Training Centre
+help:502:b	Roused to the need for coastal defence by Perry's arrival, the shogunate opened the Naval Training Centre at Nagasaki.\n\nStudy here and your Kōgi and Vision go up.
+help:502:0	Scholars
+help:503:t	Scholars
+help:503:b	They are found at scholars' houses. A National Learning scholar raises Sonnō, a Confucian scholar Sabaku, and a Dutch Learning scholar Vision. But do not forget that each meeting costs 3 ryō.
+help:503:0	Kōgi Ideology
+help:504:t	Kōgi Ideology
+help:504:b	The ideology that would have the Court and the shogunate exist side by side.
+help:504:0	Sonnō Ideology
+help:504:1	Sabaku Ideology
+help:504:2	Sabaku Ideology
+help:505:t	Sabaku Ideology
+help:505:b	The ideology that would keep a government centred on the shogunate.
+help:505:0	Sonnō Ideology
+help:505:1	Kōgi Ideology
+help:505:2	Shishi
+help:506:t	Shishi
+help:506:b	A samurai rank belonging to no domain. In class it is treated the same as a domain samurai.
+help:506:0	Merchants
+help:507:t	Merchants
+help:507:b	They are found at merchant houses and foreign firms. Go to them and you can sell local goods or buy foreign wares.
+help:507:0	Shinsengumi
+help:508:t	Shinsengumi
+help:508:b	The band of rōnin that the shogunate had formed to guard Kyōto.\n\nThe captain, Kondō Isami, has the rank of house elder, the vice-captain, Hijikata Toshizō, that of councillor, and the other men the same rank as a domain samurai.
+help:508:0	Ideology
+help:509:t	Ideology
+help:509:b	The ideologies in this game are three: Sonnō, Kōgi and Sabaku. If the main figure's ideology changes, it is game over, mind you.
+help:509:0	Sonnō Ideology
+help:509:1	Kōgi Ideology
+help:509:2	Sabaku Ideology
+help:509:3	Devotion
+help:510:t	Devotion
+help:510:b	Keep up trust persuasion, and once trust reaches 80 or more, the other figure will become devoted to you. A devoted figure can be made your comrade if you wish.
+help:510:0	Trust
+help:511:t	Trust
+help:511:b	It shows how much other figures trust you.\n\nUse trust persuasion to raise it.
+help:511:0	Persuasion
+help:512:t	Persuasion
+help:512:b	A command for talking one to one with another figure, to change the ideology the other believes in or to win the other's trust.
+help:512:0	Sonnō Ideology
+help:513:t	Sonnō Ideology
+help:513:b	That is what we call the ideology that values the Court above the shogunate.
+help:513:0	Kōgi Ideology
+help:513:1	Sabaku Ideology
+help:513:2	Imperial Court
+help:514:t	Imperial Court
+help:514:b	It is based at the Imperial Palace in Kyōto, the Emperor's residence. Unlike the great domains and the shogunate, the Court has no Info to view. Nor can you meet the Emperor, or persuade or attack him.
+help:514:0	Townsfolk
+help:515:t	Townsfolk
+help:515:b	They are found in homes and gambling dens. They will gamble with you or keep you company in a chat.\n\nIn the Edo-period class system the word meant merchants and artisans, but in this game "townsfolk" covers everyone who is not a samurai, a merchant or the like.
+help:515:0	Shogunate
+help:516:t	Shogunate
+help:516:b	Based at Edo Castle, it holds six areas of shogunate land (land under its direct rule) across the country.
+help:516:0	Domain School
+help:517:t	Domain School
+help:517:b	The school each domain opens for the education of its samurai. Study here and your Kōgi goes up.
+help:517:0	Domain Government
+help:518:t	Domain Government
+help:518:b	Commands for the internal affairs and armaments of a great domain, carried out once a month at month's end. Only the figure who is lord can perform them. Even if you are not the lord, you can carry out Domain Government once you persuade the lord to become devoted to you.
+help:518:0	Domain Troops
+help:519:t	Domain Troops
+help:519:b	Each great domain has two kinds of domain troops, the 1st Unit and the 2nd Unit. The 1st Unit guards the castle, and the 2nd Unit can attack the troops of other great domains. However strong the opponent, you cannot use domain troops to attack a figure.\n\nThe commands available are Attack and Info for the 1st Unit, and Move, Attack, Info and the port Special command for the 2nd Unit.
+help:519:0	Rank: Domain
+help:520:t	Rank: Domain
+help:520:b	A figure belonging to a great domain has one of four ranks:\n\n- Lord (Daimyō)\n- House Elder (Karō)\n- Councillor (Jūshin)\n- Samurai (Hanshi)\n\nThey run from the highest down.
+help:520:0	Rank: Shogunate
+help:521:t	Rank: Shogunate
+help:521:b	A figure belonging directly to the shogunate has one of four ranks:\n\n- Shōgun\n- Rōjū\n- Magistrate (Bugyō)\n- Vassal (Bakushin)\n\nThey run from the highest down.
+help:521:0	Rank: Court
+help:522:t	Rank: Court
+help:522:b	A figure belonging to the Court has one of four ranks:\n\n- Emperor (Tennō)\n- Minister (Daijin)\n- Gisō (Court Adviser)\n- Courtier (Chōshin)\n\nThey run from the highest down.
+help:522:0	Meeting
+help:523:t	Meeting
+help:523:b	A command for meeting another figure. The other tells you his views, and you consider whether you can agree. If you agree, your Vision goes up.\n\nIt rises most at the first meeting, so it pays to meet as many figures as you can.
+help:523:0	Great Domain
+help:524:t	Great Domain
+help:524:b	In the last days of the shogunate, a domain with real political and economic strength was called a great domain. "Ishin no Arashi" has 17 of them across the land.
+help:524:0	Figure
+help:525:t	Figure
+help:525:b	We call the people who appear in the game figures. You, of course, are a figure too.

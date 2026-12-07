@@ -1,0 +1,89 @@
+8001d96c	I cannot carry any more local goods.
+8001d98c	Our local goods are %d ryō a kin. Will that do?
+8001d9bc	How much will you pay?
+8001d9d4	What a stingy fellow.
+8001d9f0	How many? (Funds: %d)
+8001da10	Thank you kindly.
+8001da1c	Just looking?
+8001daec	Funds: 
+800a8810	Even
+800a880c	Odd
+8001daf8	%s-%s, %s! 
+8001dd4c	%s %s-dono?
+800a8820	Result
+800a8828	 heard 
+8001dd5c	 and was swayed.
+800a882c	Vision
+800a883c	+
+800a8838	-
+800a8844	Sonnō
+800a884c	Kōgi
+800a8854	Sabaku
+8001dd6c	Take care of yourself.
+800a885c	Result
+800a8864	Stamina
+8001dd84	Max Stamina
+800a886c	+%2d
+8001dd90	There is nothing more to learn here.
+8001ddb0	 was caught
+8001ddbc	You've committed some crime, surely!
+8001ddd4	Liar! (Smack!)
+800a887c	Stamina
+8001ddec	Max Stamina
+8001ddf8	Enough. Release him.
+8001de0c	 was released.
+8001de20	Punish this man.
+8001de34	Punish him, then let him go.
+8001de50	One moment
+800a8888	.
+8001de60	! Under arrest!
+8001de70	Make a run for it...?
+8001de88	Looks like I got away.
+8001dea4	You may pass.
+8001deb4	Halt, %s! Tenchū!!
+8001dec8	Safe travels.
+8001dedc	You can't persuade the Emperor or shōgun.
+8001def8	I can't trust a man of another ideology.
+8001df18	That is your main figure: cannot persuade.
+8001df4c	I too am a busy man.
+8001df38	I am in haste, so...
+8001df68	Your rank is too low. Come back later.
+8001df88	Cannot persuade %s.
+800a88ac	Result
+8001e088	Max Stamina +
+8001e094	Stamina +
+8001e0a0	Spirit +
+800a88d0	Result
+8001e140	Max Stamina +
+8001e14c	Stamina +
+8001e158	Spirit +
+800a88f0	Result
+8001e1b8	Max Stamina +
+8001e1c4	Stamina +
+8001e1d0	Spirit +
+800a8914	Result
+8001e288	Spirit +
+800a8920	Whom?
+800a8928	 Persuade 
+800a8930	 Meet 
+800a8938	To whom?
+800a8940	 Confirm 
+800a8954	Meet
+800a894c	Persuade
+8001e294	%s: no one\navailable.
+800a896c	ideological 
+8001e2fc	Which unit?
+800a8974	%4d men
+8001e30c	We are comrades!
+8001e320	You cannot attack the Emperor or shōgun.
+8001e33c	Cannot attack %s.
+800a7e2c	Sonnō
+800a7e24	Kōgi
+800a7e1c	Sabaku
+800108c4	The time has come to drive out the foreigners! The whole nation must now carry out jōi!
+800108a0	I hereby proclaim the Restoration of Imperial Rule!
+8001085c	Henceforth the Court shall be the centre, with the domains and shōgun governing as one.
+8001080c	The shogunate can no longer unite Japan. I return the government to the Emperor.
+800107d0	We shall strengthen shogunate authority and face the foreign powers with arms.
+8001078c	Now the shōgun's house shall lead, steering the nation in council with the domains.
+8001074c	The shogunate has fallen. Is it not time to rebuild the government around the Court?

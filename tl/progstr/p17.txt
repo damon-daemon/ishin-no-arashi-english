@@ -1,0 +1,97 @@
+8008ade8	Farewell, %s-dono.\nWe may yet meet again somewhere.
+8008ae24	Is that so? Then I shall go my own way. May we each see the path we believe in through to its end!
+8008ae80	Very well. Then I shall take my leave.
+8001d240	Ah, %s-dono.
+8001d22c	Oh, %s-dono.
+8001d218	Are you %s-dono?
+8001d208	Are you %s-dono?
+8001d7bc	"Forget the shogunate! Led by the Court,
+8001d79c	the whole nation must fight the foreigners!"
+8001d770	"To meet the Western powers as equals,
+8001d760	we must first grow strong.
+8001d734	For that we need a new state to replace
+8001d71c	the powerless shogunate."
+8001d6f0	"To unite a Japan in turmoil, Court and
+8001d6c4	shogunate must be made one, and a
+8001d6ac	council with the daimyō should rule."
+8001d684	"For Japan to become one nation in peace,
+8001d65c	the shogunate must return rule to the
+8001d640	Court, and a parliament under it govern."
+8001d618	"We must strengthen the shōgun, our true
+8001d5f8	lord, and raise Tokugawa prestige."
+8001d5d0	"We must unite shogunate power with the
+8001d5a8	Court's authority and restore order to Japan."
+8001d580	"To deal with foreign nations as equals,
+8001d568	we need stronger armed forces.
+8001d540	And for that, we must first consolidate
+8001d52c	our domestic political system."
+8001d504	"First, the shogunate must return power.
+8001d4d8	After that, politics should be run by a
+8001d4c4	parliament."
+8001d49c	"Japan cannot fight the Powers as it is.
+8001d48c	It is quite hopeless.
+8001d460	We must open the country first, build up
+8001d448	strength, then overwhelm the foreigners."
+8001d41c	"From now on we must forget shogunate and
+8001d3f4	domains, and aim for a unified state
+8001d3dc	under an able shōgun and able lords."
+8001d3b0	"From now on we must not fight foreigners
+8001d384	blindly, but learn from their fine culture
+800a86a4	and grow strong."
+8001d358	"What Japan needs now is for able men
+8001d32c	in every region to rise up for freedom,
+800a869c	whatever their rank."
+8001d300	"To be reborn as a match for the Powers,
+8001d2d4	Japan needs great domains like Satsuma
+8001d2c0	and Chōshū, not the shogunate."
+8001d294	"The domains must unite and topple the
+8001d268	shogunate; the Court shall then govern,
+8001d24c	and the Emperor lead all Japan in jōi."
+800a87bc	Matsumae
+800a87b4	Aomori
+800a87ac	Noda
+800a87a4	Chōshi
+800a879c	Niigata
+800a8794	Edo
+800a878c	Ogi
+800a8784	Kashiwazaki
+800a877c	Shimoda
+800a8774	Wajima
+800a876c	Tsuruga
+800a8764	Miyazu
+800a875c	Akashi
+800a8758	Sakai
+800a8750	Izumo
+800a8748	Tosa
+800a8740	Shimonoseki
+800a8738	Okayama
+800a8730	Imabari
+800a8728	Nagasaki
+800a8720	Kokura
+800a8718	Kagoshima
+800a8804	1
+800a8800	2
+800a87fc	3
+800a87f8	4
+800a87f4	5
+800a87f0	6
+8001dd24	Your talk of overthrowing the shogunate
+8001dd14	is utterly impossible.
+8001dcec	I shall not charge you this time, but
+8001dcd8	from now on, do not act rashly.
+8001dcb8	To preach overthrow is outrageous!
+8001dc90	Depending on what you say and do, you
+8001dc7c	will be severely punished.
+8001dc54	This return of rule you speak of is
+8001dc48	unthinkable.
+8001dc24	Refrain from such talk from now on.
+8001dbfc	Even the shōgun is troubled over the
+8001dbf0	return of rule to the Emperor.
+8001dbc8	You too must refrain from rash words
+800a8814	and deeds.
+8001dba4	The shōgun is most pleased with your
+8001db8c	loyalty to the shogunate.
+8001db68	Keep serving the Tokugawa house.
+8001db44	The Tokugawa shogunate now faces a crisis.
+8001db1c	To preserve the Tokugawa house, I want you
+8001db04	to strive harder than ever.

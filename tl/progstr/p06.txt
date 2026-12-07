@@ -1,0 +1,91 @@
+8001171c	How's that!
+80011708	I win!
+800116e4	A draw... You're quite good, my friend.
+800a7f74	Oh!
+8001175c	Eh!? What?
+80011728	(Now's my chance to swap cards! I think I can swap 3.)
+800117b8	Ah!
+800117a0	Eh!? What? What?
+8001176c	(Now's my chance to swap cards! I think I can swap 5.)
+800117e4	Slurp...
+800117d8	Slurp...
+800117c4	Nothing beats tea.
+800119e0	Oh dear. Too many stray thoughts to focus.
+800119c0	How unlike me. I'm ashamed.
+80011998	Meditation is harder than it looks.
+80011980	Hmm. My mind is restless.
+80011960	Meditation isn't bad at all.
+8001193c	Mm, my head feels far less stiff.
+80011928	My head is clear.
+8001190c	Ah, clear and bracing.
+800118e8	...What a refreshing feeling!
+800118d0	Ha, I'm full of vigour!
+80011a98	I'm hungry.
+80011a7c	Pardon me, a quick bite.
+80011a50	...Gobble gobble... munch munch... gulp...
+80011a3c	Ah, that's better.
+80011a24	(What a rude fellow.)
+80011a08	Not that there's anything to eat.
+80011fec	Play a card
+80011fe0	Discard
+80011fd4	Draw Cards
+80011fc8	Swap Cards
+80012028	Calm
+8001201c	Cool
+80012010	Normal
+80012004	Warm
+80011ff8	Heated
+80012040	Same view
+80012034	Same goal
+8001211c	Farewell, %s-dono.\nPerhaps we shall meet again somewhere.
+800120c0	I see. Then I shall go my own way too. May we each fulfil the path we believe in!
+80012094	Very well. Then I shall take my leave.
+80088a70	You seem new to persuasion. Allow me to\nexplain.
+80088a9c	Persuasion goes in turns. In each turn\nboth sides play cards alternately.
+80088ad4	The basic cards are of four kinds:\nQuestion, Answer, Claim and Rebuttal.
+80088b1c	Question and Answer, and Claim and\nRebuttal, form pairs.
+80088b60	If the other side plays Question, you must\nplay Answer; if Claim, you must\nplay Rebuttal.
+80088bb8	Conversely, if they play Answer, you play\nQuestion; if Rebuttal, you play Claim.
+80088c00	If you run out of cards to play, or choose\nto stop, you lose that turn.
+80088c48	The more cards you win with, the more\ndamage you deal.
+80088c88	Press the Triangle button on a card to\nsee its description.
+80088cc4	The rest you had best learn in practice.
+80088cec	Now, let us begin.
+800a8148	Tōhoku
+800a8140	Shin'etsu
+800a8138	Kantō
+800a8130	Chūbu
+800a8128	Kinki
+800a8120	Chūgoku
+800a8118	Shikoku
+800a8110	Kyūshū
+800a8108	Edo
+800a8100	Kyōto
+800a80f8	Ōsaka
+800a80f4	Hagi
+800a80ec	Shimonoseki
+800a80e4	Kōchi
+800a80dc	Nagasaki
+800a80d4	Kagoshima
+800a81b0	Sonnō
+800a81a8	Kinnō
+800a81a0	Tōbaku
+800a8198	Kōgi
+8001221c	Domain Union
+80012210	Return of Power
+800a8190	Sabaku
+80012204	Shogunate Power
+800121f8	Court-Shogunate Union
+800a8188	Studies
+800a8180	Wagaku
+800a8178	Yōgaku
+800a8170	Martial Arts
+800a8168	Swordsmanship
+800a8160	School
+800a8158	Info
+800121ec	Domestic Affairs
+800121e0	World Affairs
+800a8150	Chores
+800a81c8	Novice
+800a81c0	Mid
+800a81b8	Senior

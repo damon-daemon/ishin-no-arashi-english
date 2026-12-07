@@ -1,0 +1,666 @@
+# Person names: surname:i + given:i = one person (i < 201); given 201-230 = generic officers
+# (no surname). Spellings from the Bakumatsu Shishiden patch (tl/names/persons.txt) where the
+# person is in it. given "first / second" = the two copies of the table (scenarios).
+# 0 坂本 龍馬
+surname:000	Sakamoto
+given:000	Ryōma
+# 1 島津 斉彬
+surname:001	Shimazu
+given:001	Nariakira
+# 2 西郷 隆盛
+surname:002	Saigō
+given:002	Takamori
+# 3 吉田 松陰
+surname:003	Yoshida
+given:003	Shōin
+# 4 高杉 晋作
+surname:004	Takasugi
+given:004	Shinsaku
+# 5 桂 小五郎
+surname:005	Katsura
+given:005	Kogorō
+# 6 井伊 直弼
+surname:006	Ii
+given:006	Naosuke
+# 7 勝 海舟
+surname:007	Katsu
+given:007	Kaishū
+# 8 南部 利剛
+surname:008	Nanbu
+given:008	Toshihisa
+# 9 楢山 佐渡
+surname:009	Narayama
+given:009	Sado
+# 10 東 中務
+surname:010	Higashi
+given:010	Nakatsukasa
+# 11 大島 高任
+surname:011	Ōshima
+given:011	Takatō
+# 12 三戸 式部
+surname:012	Sannohe
+given:012	Shikibu
+# 13 伊達 慶邦
+surname:013	Date
+given:013	Yoshikuni
+# 14 但木 土佐
+surname:014	Tadaki
+given:014	Tosa
+# 15 大槻 磐渓
+surname:015	Ōtsuki
+given:015	Bankei
+# 16 遠藤 允信
+surname:016	Endō
+given:016	Sanenobu
+# 17 菊地 虎太郎
+surname:017	Kikuchi
+given:017	Toratarō
+# 18 細谷 十太夫
+surname:018	Hosoya
+given:018	Jūdayū
+# 19 松平 容保
+surname:019	Matsudaira
+given:019	Katamori
+# 20 西郷 頼母
+surname:020	Saigō
+given:020	Tanomo
+# 21 萱野 権兵衛
+surname:021	Kayano
+given:021	Gonbei
+# 22 神保 修理
+surname:022	Jinbo
+given:022	Shuri
+# 23 田中 土佐
+surname:023	Tanaka
+given:023	Tosa
+# 24 山本 覚馬
+surname:024	Yamamoto
+given:024	Kakuma
+# 25 上杉 斉憲
+surname:025	Uesugi
+given:025	Narinori
+# 26 色部 長門
+surname:026	Irobe
+given:026	Nagato
+# 27 甘粕 継成
+surname:027	Amakasu
+given:027	Tsugushige
+# 28 雲井 竜雄
+surname:028	Kumoi
+given:028	Tatsuo
+# 29 若林 作兵衛
+surname:029	Wakabayashi
+given:029	Sakubei
+# 30 徳川 慶篤
+surname:030	Tokugawa
+given:030	Yoshiatsu
+# 31 徳川 斉昭
+surname:031	Tokugawa
+given:031	Nariaki
+# 32 安島 帯刀
+surname:032	Ajima
+given:032	Tatewaki
+# 33 結城 寅寿
+surname:033	Yūki
+given:033	Toraju
+# 34 市川 三左衛門
+surname:034	Ichikawa
+given:034	Sanzaemon
+# 35 武田 耕雲斎
+surname:035	Takeda
+given:035	Kōunsai
+# 36 会沢 正志斉
+surname:036	Aizawa
+given:036	Seishisai
+# 37 高橋 多一郎
+surname:037	Takahashi
+given:037	Taichirō
+# 38 藤田 小四郎
+surname:038	Fujita
+given:038	Koshirō
+# 39 武田 金次郎
+surname:039	Takeda
+given:039	Kinjirō
+# 40 牧野 忠恭
+surname:040	Makino
+given:040	Tadayuki
+# 41 河井 継之助
+surname:041	Kawai
+given:041	Tsugunosuke
+# 42 山本 帯刀
+surname:042	Yamamoto
+given:042	Tatewaki
+# 43 二見 虎三郎
+surname:043	Futami
+given:043	Torasaburō
+# 44 松平 慶永
+surname:044	Matsudaira
+given:044	Yoshinaga
+# 45 松平 直廉
+surname:045	Matsudaira
+given:045	Naokiyo
+# 46 中根 雪江
+surname:046	Nakane
+given:046	Sekkō
+# 47 橋本 左内
+surname:047	Hashimoto
+given:047	Sanai
+# 48 由利 公正
+surname:048	Yuri
+given:048	Kimimasa
+# 49 徳川 慶勝
+surname:049	Tokugawa
+given:049	Yoshikatsu
+# 50 徳川 義宜
+surname:050	Tokugawa
+given:050	Yoshinori
+# 51 成瀬 正肥
+surname:051	Naruse
+given:051	Masamitsu
+# 52 田宮 如雲
+surname:052	Tamiya
+given:052	Joun
+# 53 松平 春猷 / 定敬
+surname:053	Matsudaira
+given:053	Harumichi / Sadaaki
+# 54 酒井 孫八郎
+surname:054	Sakai
+given:054	Magohachirō
+# 55 立見 尚文
+surname:055	Tatsumi
+given:055	Naofumi
+# 56 吉村 権左衛門
+surname:056	Yoshimura
+given:056	Gonzaemon
+# 57 山脇 十左衛門
+surname:057	Yamawaki
+given:057	Jūzaemon
+# 58 井伊 直憲
+surname:058	Ii
+given:058	Naonori
+# 59 長野 主膳
+surname:059	Nagano
+given:059	Shuzen
+# 60 岡本 半介
+surname:060	Okamoto
+given:060	Hansuke
+# 61 木俣 土佐
+surname:061	Kimata
+given:061	Tosa
+# 62 河手 主水
+surname:062	Kawate
+given:062	Mondo
+# 63 浅野 斎粛 / 長訓
+surname:063	Asano
+given:063	Nariyuki / Nagamichi
+# 64 辻 将曹
+surname:064	Tsuji
+given:064	Shōsō
+# 65 浅野 右近
+surname:065	Asano
+given:065	Ukon
+# 66 野村 帯刀
+surname:066	Nomura
+given:066	Tatewaki
+# 67 船越 衛
+surname:067	Funakoshi
+given:067	Mamoru
+# 68 毛利 敬親
+surname:068	Mōri
+given:068	Takachika
+# 69 国司 信濃
+surname:069	Kunishi
+given:069	Shinano
+# 70 福原 越後
+surname:070	Fukuhara
+given:070	Echigo
+# 71 益田 右衛門介
+surname:071	Masuda
+given:071	Uemonnosuke
+# 72 椋梨 藤太
+surname:072	Mukunashi
+given:072	Tōta
+# 73 長井 雅楽
+surname:073	Nagai
+given:073	Uta
+# 74 周布 政之助
+surname:074	Sufu
+given:074	Masanosuke
+# 75 来島 又兵衛
+surname:075	Kijima
+given:075	Matabei
+# 76 大村 益次郎
+surname:076	Ōmura
+given:076	Masujirō
+# 77 広沢 真臣
+surname:077	Hirosawa
+given:077	Saneomi
+# 78 久坂 玄瑞
+surname:078	Kusaka
+given:078	Genzui
+# 79 品川 弥二郎
+surname:079	Shinagawa
+given:079	Yajirō
+# 80 伊藤 博文
+surname:080	Itō
+given:080	Hirobumi
+# 81 井上 馨
+surname:081	Inoue
+given:081	Kaoru
+# 82 山県 有朋
+surname:082	Yamagata
+given:082	Aritomo
+# 83 世良 修蔵
+surname:083	Sera
+given:083	Shūzō
+# 84 伊達 宗城
+surname:084	Date
+given:084	Munenari
+# 85 伊達 宗徳
+surname:085	Date
+given:085	Mune'e
+# 86 吉見 左膳
+surname:086	Yoshimi
+given:086	Sazen
+# 87 都築 壮蔵
+surname:087	Tsuzuki
+given:087	Sōzō
+# 88 林 玖十郎
+surname:088	Hayashi
+given:088	Kujūrō
+# 89 山内 容堂
+surname:089	Yamauchi
+given:089	Yōdō
+# 90 山内 豊範
+surname:090	Yamauchi
+given:090	Toyonori
+# 91 吉田 東洋
+surname:091	Yoshida
+given:091	Tōyō
+# 92 後藤 象二郎
+surname:092	Gotō
+given:092	Shōjirō
+# 93 福岡 孝悌
+surname:093	Fukuoka
+given:093	Takachika
+# 94 板垣 退助
+surname:094	Itagaki
+given:094	Taisuke
+# 95 武市 半平太
+surname:095	Takechi
+given:095	Hanpeita
+# 96 吉村 寅太郎
+surname:096	Yoshimura
+given:096	Toratarō
+# 97 中岡 慎太郎
+surname:097	Nakaoka
+given:097	Shintarō
+# 98 岩崎 弥太郎
+surname:098	Iwasaki
+given:098	Yatarō
+# 99 岡田 以蔵
+surname:099	Okada
+given:099	Izō
+# 100 小南 五郎
+surname:100	Kominami
+given:100	Gorō
+# 101 鍋島 閑叟
+surname:101	Nabeshima
+given:101	Kansō
+# 102 鍋島 直大
+surname:102	Nabeshima
+given:102	Naohiro
+# 103 江藤 新平
+surname:103	Etō
+given:103	Shinpei
+# 104 大隈 重信
+surname:104	Ōkuma
+given:104	Shigenobu
+# 105 大木 喬任
+surname:105	Ōki
+given:105	Takatō
+# 106 副島 種臣
+surname:106	Soejima
+given:106	Taneomi
+# 107 細川 斉護
+surname:107	Hosokawa
+given:107	Narimori
+# 108 横井 小楠
+surname:108	Yokoi
+given:108	Shōnan
+# 109 長岡 監物
+surname:109	Nagaoka
+given:109	Kenmotsu
+# 110 元田 永孚
+surname:110	Motoda
+given:110	Nagazane
+# 111 大田黒 伴雄
+surname:111	Ōtaguro
+given:111	Tomoo
+# 112 宮部 鼎蔵
+surname:112	Miyabe
+given:112	Teizō
+# 113 河上 彦斎
+surname:113	Kawakami
+given:113	Gensai
+# 114 島津 久光
+surname:114	Shimazu
+given:114	Hisamitsu
+# 115 島津 忠義
+surname:115	Shimazu
+given:115	Tadayoshi
+# 116 大久保 利通
+surname:116	Ōkubo
+given:116	Toshimichi
+# 117 島津 豊後
+surname:117	Shimazu
+given:117	Bungo
+# 118 田中 新兵衛
+surname:118	Tanaka
+given:118	Shinbei
+# 119 伊地知 正治
+surname:119	Ijichi
+given:119	Masaharu
+# 120 有馬 新七
+surname:120	Arima
+given:120	Shinshichi
+# 121 別府 晋介
+surname:121	Beppu
+given:121	Shinsuke
+# 122 五代 友厚
+surname:122	Godai
+given:122	Tomoatsu
+# 123 中村 半次郎
+surname:123	Nakamura
+given:123	Hanjirō
+# 124 黒田 清隆
+surname:124	Kuroda
+given:124	Kiyotaka
+# 125 村田 新八
+surname:125	Murata
+given:125	Shinpachi
+# 126 海江田 信義
+surname:126	Kaeda
+given:126	Nobuyoshi
+# 127 九条 尚忠
+surname:127	Kujō
+given:127	Hisatada
+# 128 近衛 忠熙
+surname:128	Konoe
+given:128	Tadahiro
+# 129 鷹司 政通
+surname:129	Takatsukasa
+given:129	Masamichi
+# 130 中川宮 朝彦親王
+surname:130	Prince Nakagawa
+given:130	Asahiko
+# 131 三条 実愛
+surname:131	Sanjō
+given:131	Sanenaru
+# 132 大原 重徳
+surname:132	Ōhara
+given:132	Shigetomi
+# 133 三条 実美
+surname:133	Sanjō
+given:133	Sanetomi
+# 134 姉小路 公知
+surname:134	Anegakōji
+given:134	Kintomo
+# 135 岩倉 具視
+surname:135	Iwakura
+given:135	Tomomi
+# 136 西園寺 公望
+surname:136	Saionji
+given:136	Kinmochi
+# 137 安藤 信正
+surname:137	Andō
+given:137	Nobumasa
+# 138 堀田 正睦
+surname:138	Hotta
+given:138	Masayoshi
+# 139 久世 広周
+surname:139	Kuze
+given:139	Hirochika
+# 140 板倉 勝静
+surname:140	Itakura
+given:140	Katsukiyo
+# 141 小笠原 長行
+surname:141	Ogasawara
+given:141	Nagamichi
+# 142 永井 尚志
+surname:142	Nagai
+given:142	Naoyuki
+# 143 岩瀬 忠震
+surname:143	Iwase
+given:143	Tadanari
+# 144 榎本 武揚
+surname:144	Enomoto
+given:144	Takeaki
+# 145 小栗 忠順
+surname:145	Oguri
+given:145	Tadamasa
+# 146 大久保 一翁
+surname:146	Ōkubo
+given:146	Ichiō
+# 147 山岡 鉄舟
+surname:147	Yamaoka
+given:147	Tesshū
+# 148 今井 信郎
+surname:148	Imai
+given:148	Nobuo
+# 149 男谷 精一郎
+surname:149	Odani
+given:149	Seiichirō
+# 150 福沢 諭吉
+surname:150	Fukuzawa
+given:150	Yukichi
+# 151 榊原 鍵吉
+surname:151	Sakakibara
+given:151	Kenkichi
+# 152 佐々木 只三郎
+surname:152	Sasaki
+given:152	Tadasaburō
+# 153 中浜 万次郎
+surname:153	Nakahama
+given:153	Manjirō
+# 154 前島 密
+surname:154	Maejima
+given:154	Hisoka
+# 155 海雄 
+surname:155	Kaiyū
+given:155	
+# 156 黙霖 
+surname:156	Mokurin
+given:156	
+# 157 清河 八郎
+surname:157	Kiyokawa
+given:157	Hachirō
+# 158 真木 和泉
+surname:158	Maki
+given:158	Izumi
+# 159 天野 八郎
+surname:159	Amano
+given:159	Hachirō
+# 160 斉藤 弥九郎
+surname:160	Saitō
+given:160	Yakurō
+# 161 千葉 周作
+surname:161	Chiba
+given:161	Shūsaku
+# 162 桃井 春蔵
+surname:162	Momonoi
+given:162	Shunzō
+# 163 大州 鉄然
+surname:163	Ōzu
+given:163	Tetsunen
+# 164 相楽 総三
+surname:164	Sagara
+given:164	Sōzō
+# 165 千葉 重太郎
+surname:165	Chiba
+given:165	Jūtarō
+# 166 池 内蔵太
+surname:166	Ike
+given:166	Kurata
+# 167 新宮 馬之助
+surname:167	Shingū
+given:167	Umanosuke
+# 168 近藤 長次郎
+surname:168	Kondō
+given:168	Chōjirō
+# 169 陸奥 宗光
+surname:169	Mutsu
+given:169	Munemitsu
+# 170 長岡 謙吉
+surname:170	Nagaoka
+given:170	Kenkichi
+# 171 永倉 新八
+surname:171	Nagakura
+given:171	Shinpachi
+# 172 近藤 勇
+surname:172	Kondō
+given:172	Isami
+# 173 土方 歳三
+surname:173	Hijikata
+given:173	Toshizō
+# 174 沖田 総司
+surname:174	Okita
+given:174	Sōji
+# 175 芹沢 鴨
+surname:175	Serizawa
+given:175	Kamo
+# 176 孝明 天皇
+surname:176	Emperor
+given:176	Kōmei
+# 177 明治 天皇
+surname:177	Emperor
+given:177	Meiji
+# 178 徳川 家茂
+surname:178	Tokugawa
+given:178	Iemochi
+# 179 徳川 家慶
+surname:179	Tokugawa
+given:179	Ieyoshi
+# 180 徳川 家定
+surname:180	Tokugawa
+given:180	Iesada
+# 181 一橋 慶喜
+surname:181	Hitotsubashi
+given:181	Yoshinobu
+# 182 緒方 洪庵
+surname:182	Ogata
+given:182	Kōan
+# 183 池内 大学
+surname:183	Ikeuchi
+given:183	Daigaku
+# 184 大国 隆正
+surname:184	Ōkuni
+given:184	Takamasa
+# 185 西 周
+surname:185	Nishi
+given:185	Amane
+# 186 平野 国臣
+surname:186	Hirano
+given:186	Kuniomi
+# 187 三野村 利左衛門
+surname:187	Minomura
+given:187	Rizaemon
+# 188 小野 善右衛門
+surname:188	Ono
+given:188	Zen'emon
+# 189 鴻池 善右衛門
+surname:189	Kōnoike
+given:189	Zen'emon
+# 190 加島屋 久右衛門
+surname:190	Kajimaya
+given:190	Kyūemon
+# 191 白石 正一郎
+surname:191	Shiraishi
+given:191	Shōichirō
+# 192 吉富 藤兵衛
+surname:192	Yoshitomi
+given:192	Tōbei
+# 193 グラバ ー
+surname:193	Glover
+given:193	
+# 194 古高 俊太郎
+surname:194	Furutaka
+given:194	Shuntarō
+# 195 新門 辰五郎
+surname:195	Shinmon
+given:195	Tatsugorō
+# 196 飯岡 助五郎
+surname:196	Iioka
+given:196	Sukegorō
+# 197 清水 次郎長
+surname:197	Shimizu
+given:197	Jirochō
+# 198 車 善七
+surname:198	Kuruma
+given:198	Zenshichi
+# 199 佐久間 象山
+surname:199	Sakuma
+given:199	Shōzan
+# 200 河田 小龍
+surname:200	Kawada
+given:200	Shōryō
+# 201  忠直
+given:201	Tadanao
+# 202  義直
+given:202	Yoshinao
+# 203  家盛
+given:203	Iemori
+# 204  利盛
+given:204	Toshimori
+# 205  慶勝
+given:205	Yoshikatsu
+# 206  尚直
+given:206	Hisanao
+# 207  春永
+given:207	Harunaga
+# 208  重信
+given:208	Shigenobu
+# 209  新介
+given:209	Shinsuke
+# 210  信治
+given:210	Nobuharu
+# 211  直正
+given:211	Naomasa
+# 212  利正
+given:212	Toshimasa
+# 213  忠順
+given:213	Tadamasa
+# 214  光吉
+given:214	Mitsuyoshi
+# 215  吉春
+given:215	Yoshiharu
+# 216  勝正
+given:216	Katsumasa
+# 217  勝利
+given:217	Katsutoshi
+# 218  正次
+given:218	Masatsugu
+# 219  吉光
+given:219	Yoshimitsu
+# 220  久長
+given:220	Hisanaga
+# 221  長治
+given:221	Nagaharu
+# 222  勝茂
+given:222	Katsushige
+# 223  信正
+given:223	Nobumasa
+# 224  春三
+given:224	Harumitsu
+# 225  重光
+given:225	Shigemitsu
+# 226  義光
+given:226	Yoshimitsu
+# 227  鉄郎
+given:227	Tetsurō
+# 228  彦雄
+given:228	Hikoo
+# 229  秀光
+given:229	Hidemitsu
+# 230  秀順
+given:230	Hidenobu

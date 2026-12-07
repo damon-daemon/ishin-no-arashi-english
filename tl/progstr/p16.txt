@@ -1,0 +1,47 @@
+8001bd14	Of low-ranking Satsuma samurai stock; one of the Three Great Men of the Restoration. Raised up by Shimazu Nariakira, he led the fall of the shogunate, the Restoration and the bloodless surrender of Edo Castle. Gentle, and loved by many.
+8001bc64	From Chōshū; one of the Three Great Men of the Restoration. A leading shishi from his youth, he achieved the Satsuma-Chōshū Alliance, turned his domain from sonnō-jōi to toppling the shogunate and carried through the Restoration. Later renamed Kido Takayoshi.
+8001bbb0	A late-Edo thinker. At ten he lectured at the Meirinkan; in Edo he studied under Sakuma Shōzan. His plot to stow away abroad failed. His Shōka Sonjuku in Hagi produced Takasugi Shinsaku, Katsura Kogorō, Kusaka Genzui, Itō Hirobumi and others.
+8001bad4	A sonnō-jōi shishi from Tosa. A rōnin, he met Katsu Kaishū and Saigō Takamori and with Satsuma's help founded the Kameyama Shachū (Kaientai). He allied the rivals Satsuma and Chōshū and moved Yamauchi Yōdō to the Return of Rule, but was assassinated in Kyōto.
+8001ba1c	A hatamoto of the shogunate. He studied Dutch learning and gunnery, trained at the Nagasaki naval school, crossed the Pacific on the Kanrin-maru and built up the navy. After Toba-Fushimi he met Saigō Takamori and won the bloodless surrender of Edo Castle.
+8001b974	Lord of Satsuma, the man who made it a great domain of the late Edo period. Enlightened and progressive, he took up Western learning, built a reverberatory furnace, founded Western-style munitions works and reformed the domain. He promoted Saigō Takamori.
+8001b8c4	Seventh son of Tokugawa Nariaki of Mito, adopted into the Hitotsubashi house. Backed by the sonnō-jōi and reform factions, he lost the succession to Iemochi; after Ii Naosuke's death he became Iemochi's guardian. The last Tokugawa shōgun.
+8001b814	Lord of Aizu. As Protector of Kyōto he led its shogunate forces and promoted the Union of Court and Shogunate. At the head of the Ōu-Etsu Alliance he fought the new army but surrendered at Wakamatsu Castle; he ended his days as priest of the Nikkō Tōshō-gū.
+8001b76c	Lord of Hikone. As Tairō he pushed for opening the country against the sonnō-jōi faction, forced through Iemochi as shōgun and the US treaty, and punished his foes in the Ansei Purge. Mito samurai killed him outside the Sakuradamon Gate.
+8001b6c0	A Chōshū shishi against the shogunate, the finest pupil of Yoshida Shōin's Shōka Sonjuku. He raised the Kiheitai when Chōshū fired on foreign ships at Shimonoseki. With Katsura Kogorō he turned the domain against the shogunate, but died of illness before the Restoration.
+8001b634	Of the Tayasu house. Confined in the Ansei Purge for opposing Ii Naosuke, he later, as Chief Political Councillor, he promoted the Union of Court and Shogunate. With Yamauchi Toyoshige and others he urged Yoshinobu to return rule to the Emperor.
+8001b578	Captain of the Shinsengumi, from Tama, Musashi. He learned Tennen Rishin-ryū swordsmanship from Kondō Shūsuke and joined the Rōshigumi, then led the Shinsengumi against anti-shogunate shishi in Kyōto. Defeated in the Boshin War, he was beheaded.
+8001bec8	An ideology that holds the Emperor and the Imperial Court in reverence and seeks to conduct politics with them as the centre of the nation. In the late Edo period, moves to overthrow the shogunate in the name of reverence for the Emperor also grew strong.
+8001be3c	An ideology which holds that the shogunate alone cannot withstand foreign pressure, and whose ideal is a government where three forces, the great domains, the shogunate and the Court, coexist in balance and debate matters in public.
+8001bdc8	An ideology split into the Shogunate Power and Court-Shogunate Union factions; both basically trust the Tokugawa shogunate and seek to govern with the shogunate as the centre of the nation.
+8001c638	Insert a Memory Card into Memory Card slot 1.\nInsert the card and press the Circle button. Press the Cross button to go back without doing anything.
+8001c5ac	The Memory Card in Memory Card slot 1 is damaged.\nAfter replacing the card, press the Circle button. Press the Cross button to go back without doing anything.
+8001c528	The Memory Card in Memory Card slot 1 is not formatted.\nPress the Circle button to format it. Press the Cross button to go back without doing anything.
+8001c4b0	Formatting the Memory Card. Until this message disappears, do not turn off the power or remove the card.
+8001c420	Formatting the Memory Card failed. Please check the Memory Card in Memory Card slot 1.\nPress any button to go back without doing anything.
+8001c388	The Memory Card in Memory Card slot 1 does not have enough free blocks.\nAfter replacing the card, press the Circle button. Press the Cross button to go back without doing anything.
+8001c2e8	The Memory Card in Memory Card slot 1 has no Ishin no Arashi data. After replacing the card, press the Circle button. Press the Cross button to go back without doing anything.
+8001ce28	Naval School
+800a85c8	Edo
+800a85c0	Kyōto
+800a85b8	Ōsaka
+800a85b4	Hagi
+800a85ac	Shimonoseki
+800a85a4	Kōchi
+800a859c	Nagasaki
+800a8594	Kagoshima
+800a8638	Confucian
+800a8630	Kokugaku
+800a8628	Rangaku
+800a8620	Domain School
+8001c79c	-
+8001c788	-
+8001c774	-
+8001c760	-
+8001c74c	-
+8001c738	-
+8001c724	-
+8001c710	-
+8001c6fc	Ii Naosuke
+8001c6e8	Takasugi Shinsaku
+8001c6d4	Matsudaira Yoshinaga
+8001c6c0	Kondō Isami

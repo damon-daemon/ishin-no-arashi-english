@@ -1,0 +1,97 @@
+80016a6c	Listen, there are 22 ports up and down the land, from Matsumae in the north to Kagoshima in the south.
+80016a20	Each port has fixed destinations, so if you learn them, travelling gets a good deal easier.
+800169f8	The fare is 20 ryō, near or far.
+800169dc	Well then, that saves us the talk.
+800169c4	Hey, first time at a mine?
+80016988	Thought as much. Right, let me teach you a thing or two.
+80016944	Don't you worry, it's easy. You just keep digging until the gold turns up.
+80016904	How do you dig? Simple: pick one panel from each column of three.
+800168dc	Match all three and you strike something.
+80016874	But it doesn't come that easily, and a whole day's digging will leave you worn out, so be ready for that.
+80016848	All right then, dig wherever you like.
+80016818	Well now, haven't seen you before. First time buying stock?
+800167e0	Then let me explain how trade works in the village.
+800167b4	First, buy this village's local goods.
+80016780	Then you just take them to a merchant house in town and sell them.
+80016734	What are our local goods? Ho ho ho, what an odd one you are. Just look around you.
+800166f8	Mind you, I might knock a little off the price, depending...
+80016698	Selling and buying prices move with the market, so we've no idea what they'll fetch in town.
+80016684	Oh, is that so.
+80016658	Would you like to hear about doctors?
+80016634	Very well, allow me to explain.
+800165f4	I shall now restore your Stamina and Spirit.
+800165cc	Of course, there is no charge for treatment.
+800165b4	I see.
+80016588	Would you like to hear about studies?
+80016564	Then I shall explain briefly.
+80016520	You will now study to raise your Learning.
+80016500	Whether Learning rises is a matter of luck...
+800164d8	No, it depends on your own effort.
+80016480	It goes without saying, but unlike the schools in town, the castle charges no tuition.
+80016460	Now then, let us begin the lecture.
+80016434	Would you like to hear about martial arts?
+80016414	Then I shall explain briefly.
+800163cc	You will now practise swordsmanship to raise your Martial.
+800163ac	Whether Martial rises is a matter of luck...
+80016354	It goes without saying, but unlike the dōjō in town, the castle charges no instruction fee.
+80016330	Now then, let us begin practice at once.
+80016308	Well, well, young man. Haven't seen you here before.
+800162cc	Thought so. Then let me explain our menu.
+80016264	First, the Premium: the finest ingredients, superb taste, and your Stamina comes right back. That's 10 ryō.
+800161fc	Next, the Regular. Made with decent ingredients, so it restores a decent amount of Stamina. That'll be 5 ryō.
+800161c8	Check your purse and decide which one you want.
+80016198	All right, then hurry up and place your order.
+80016168	Welcome. Is this your first time at an inn?
+80016138	Then allow me to explain how the inn works.
+80016100	Once you stay at the inn, you can do nothing until tomorrow morning.
+800160d8	But your Stamina and Spirit will be restored.
+800160b0	The fee is 25 ryō.
+80016094	Now, what will it be?
+8001606c	Is this your first time seeing a doctor, friend?
+8001604c	Then I shall teach you.
+80016020	Here we restore Stamina and Spirit.
+80015ff0	It is quite unlike the eateries and inns that restore only a little.
+80015fc0	Accordingly,\nthe treatment fee is around 50 ryō.
+80015fa8	Then no explanation is needed.
+80015f6c	Sir, you look like an honest man. Is this your first time at a gambling den?
+80015f48	Then let me explain, sir.
+80015ed8	Here the dealer rolls the dice. If you think the total is even, bet on Even; if odd, bet on Odd.
+80015ea0	If you lose, your stake is forfeit; if you win, I pay you double.
+80015e74	You can bet up to 50 ryō a round.
+80015e48	I see, then step inside.
+80015e20	Well now, sir, is this your first time in the pleasure quarter?
+80015de4	Splendid. Then leave the explaining to me.
+80015d9c	Nothing hard about it, sir. You just call in the geisha and enjoy yourself.
+80015d54	And then, before you know it, your Spirit is back up to 200.
+80015d18	All for just 30 ryō. Cheap, wouldn't you say, sir?
+80015ce0	Is that so? Then please, enjoy yourself at your leisure.
+80015cc4	Visitor, is this your first time at a fencing dōjō?
+80015c9c	Then I shall explain how the dōjō works.
+80015c68	Here you will train hard to raise your Martial.
+80015c1c	At times Martial will not rise. Such is the way of the sword: train all the harder.
+80015be8	The instruction fee is fixed at 3 ryō, whether or not you improve.
+80015bcc	Then proceed.
+80015ba4	Excuse me,\nis this your first time studying?
+80015b80	Then allow me to explain.
+80015b4c	You will now study to raise your Learning.
+80015b28	Whether Learning rises is a matter of luck...
+80015b08	No, it depends on your own effort.
+80015ac8	Depending on the teacher and the place, stats other than Learning may also change.
+80015aa4	At a National Learning scholar's house, Sonnō rises.
+80015a80	At a Confucian scholar's house, Sabaku rises.
+80015a5c	At a Dutch scholar's house, Vision rises.
+80015a3c	At a domain school, Kōgi rises.
+80015a10	At the Naval Training Centre, Kōgi and Vision rise.
+800159ec	A lesson costs 3 ryō anywhere.
+800159cc	Well then, let us both do our best.
+8001598c	Welcome. Sir, is this your first time at our shop?
+80015964	Then please allow me to explain.
+80015920	We buy any local goods you have with you.
+800158c8	The buying price varies a little with the market at the time, so please sell at a price you find agreeable.
+800158a4	I see, then please go ahead.
+80015884	Hello, first time here, yes?
+80015868	Okay, I explain.
+80015830	My shop, very good things I sell.
+8001580c	But, very expensive, yes?
+800157e0	And, not always I have them, you know.
+800157b8	I see, yes. Please, come in.

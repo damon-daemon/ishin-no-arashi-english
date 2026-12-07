@@ -1,0 +1,127 @@
+help:000:t	How to Use Help
+help:001:t	Welcome to the Fūgetsu-an
+help:001:b	Well, well, welcome, welcome! I trust we shall get along famously.\n\nHere at the Fūgetsu-an, I teach all manner of things about "Ishin no Arashi", so that you may bring your full strength to bear and do great deeds. I can explain most matters myself, so do drop in without ceremony.\n\nNow then, try pressing the R1 button.
+help:001:0	Using the R1 Button
+help:002:t	Using the R1 Button
+help:002:b	Now, you do have your controller in hand? Good, good. Then let us begin at once.\n\nFirst, the R1 button. Press it, and you advance to the next topic.\n\nYou already tried it once, so you will understand, eh? Well, press it once more.
+help:002:0	Using the L1 Button
+help:003:t	Using the L1 Button
+help:003:b	Yes, yes, just so.\n\nNext, the L1 button. Press it, and you go back to the previous topic. Try pressing L1 and the previous topic will appear, you see. Then do not forget to press the R1 button again and come back here.\n\nWhen you are back, press R1 once more and we shall move on to the next topic.
+help:003:0	How to Choose
+help:004:t	How to Choose
+help:004:b	Depending on the topic, you can go on to other related topics besides "the next topic".\n\nIf a topic interests you, move the cursor to the one you wish to see and press the Circle button to confirm.
+help:004:0	Triangle and Cross Buttons
+help:004:1	Triangle and Cross Buttons
+help:004:2	Triangle and Cross Buttons
+help:005:t	Triangle and Cross Buttons
+help:005:b	Nearly there, just a little more. All that remains is the Triangle and Cross buttons.\n\nPress the Triangle button and you can jump to the contents at any time. When you wish to return to the game, press the Cross button.\n\nDo you follow?
+help:005:0	In Closing
+help:006:t	In Closing
+help:006:b	That is all for the explanation of the controls.\n\nWhenever you are in difficulty in the game, come to the Fūgetsu-an. I dare say you will find a useful hint.\n\nNow then, I expect great things of you!
+help:006:0	How to Clear the Game
+help:100:t	What Kind of Game Is "Ishin no Arashi"?
+help:101:t	How to Clear the Game
+help:101:b	There are two ways to win the game. Neither is easy, mind you.
+help:101:0	Unify the Ideology
+help:101:1	Overthrow the Shogunate by Force
+help:101:2	When Is It Game Over?
+help:102:t	Unify the Ideology
+help:102:b	You must bring the ideology of all 17 great domains across the land round to the one you believe in.
+help:102:0	Overthrow the Shogunate by Force
+help:102:1	Changing a Great Domain's Ideology
+help:102:2	Ideology
+help:102:3	When Is It Game Over?
+help:103:t	Overthrow the Shogunate by Force
+help:103:b	Just so. If you overthrow the Tokugawa shogunate by force, the Restoration is achieved. That is, unless you yourself hold the Sabaku ideology.
+help:103:0	Unify the Ideology
+help:103:1	When Is It Game Over?
+help:104:t	When Is It Game Over?
+help:104:b	However great your ambitions, take care over the following, or the game will end with your aim unfulfilled. Be warned.
+help:104:0	Your Ideology Changes
+help:104:1	Stamina Hits 0
+help:104:2	Time Runs Out
+help:104:3	What Should I Do First?
+help:105:t	Your Ideology Changes
+help:105:b	When another figure persuades you, your ideology changes. If you are persuaded too many times, even the ideology you believe in will change, so take care.\n\nIf you end up with a different ideology from the one you started with, it is game over.
+help:105:0	Stamina Hits 0
+help:105:1	Time Runs Out
+help:105:2	What Should I Do First?
+help:106:t	Stamina Hits 0
+help:106:b	When you are wounded in a fight, rest at once. If you die, all is lost. When your Stamina reaches 0, you depart for the next world. Do not overdo it.
+help:106:0	Time Runs Out
+help:106:1	Your Ideology Changes
+help:106:2	What Should I Do First?
+help:107:t	Time Runs Out
+help:107:b	If you dawdle, the world will leave you behind.\n\nThe game ends automatically on the 30th of the 12th month, 1877. Take care.
+help:107:0	Your Ideology Changes
+help:107:1	Stamina Hits 0
+help:107:2	What Should I Do First?
+help:200:t	A Guide to Play
+help:201:t	What Should I Do First?
+help:201:b	To accomplish great things, you must not spend your strength blindly. Restrain the urge to dash off, and first consider what ought to be done.
+help:201:0	Training Comes First
+help:202:t	Training Comes First
+help:202:b	When the moment comes, it is no use winning on spirit if you lose on ability. Begin by honing yourself and building up enough strength. That is to say, raise your Martial, Learning and Vision.
+help:202:0	Hone Your Martial Skill
+help:202:1	Raise Your Learning
+help:202:2	Gain Vision
+help:202:3	Make Comrades
+help:203:t	Hone Your Martial Skill
+help:203:b	The higher your Martial, the stronger your attacks and persuasion. To raise it, go to the fencing dōjō in town.\n\nA lesson costs 3 ryō each time, but what you learn from it is, of course, up to you.
+help:203:0	Raise Your Learning
+help:203:1	Gain Vision
+help:203:2	Make Comrades
+help:204:t	Raise Your Learning
+help:204:b	To win over your opponent in persuasion, passion and opinions are not enough: you need learning to back them up.\n\nTo study, go to a school of learning, a domain school or the Naval Training Centre.
+help:204:0	Gain Vision
+help:204:1	Hone Your Martial Skill
+help:204:2	Make Comrades
+help:205:t	Gain Vision
+help:205:b	Broadening your experience and gaining Vision is also important for becoming a skilled persuader. To raise Vision, attend a school of learning, or meet a figure whose Vision is higher than your own.
+help:205:0	Hone Your Martial Skill
+help:205:1	Raise Your Learning
+help:205:2	Make Comrades
+help:206:t	Make Comrades
+help:206:b	Among the figures who believe in the same ideology as you, pick out the promising ones and persuade them until they become devoted to you. A figure who becomes your comrade will work for you as your own hands and feet.
+help:206:0	How Do I Persuade?
+help:207:t	How Do I Persuade?
+help:207:b	To persuade, use the Persuade command. There are two kinds of persuasion, so use whichever suits your purpose.
+help:207:0	Ideology Persuasion
+help:207:1	Trust Persuasion
+help:207:2	Changing a Great Domain's Ideology
+help:208:t	Ideology Persuasion
+help:208:b	If your ideology persuasion succeeds, you can change your opponent's ideology. But if, on the contrary, you are the one persuaded, your own ideology will change. Do not forget that.
+help:208:0	Trust Persuasion
+help:208:1	Changing a Great Domain's Ideology
+help:209:t	Trust Persuasion
+help:209:b	If your trust persuasion succeeds, you gain your opponent's trust. Once their trust reaches 80 or more, you can make that person your comrade.\n\nYou can give a comrade all sorts of commands, just like the main figure.
+help:209:0	Ideology Persuasion
+help:209:1	Changing a Great Domain's Ideology
+help:210:t	Changing a Great Domain's Ideology
+help:210:b	To change a great domain's ideology, you need only change the ideology of its lord, councillors and house elders.\n\nWho holds the key differs from domain to domain, so size up your opponent well. Mind you, if the gap in rank is too wide you cannot persuade them directly, so take care.
+help:210:0	Rank
+help:210:1	Money Matters Too
+help:211:t	Money Matters Too
+help:211:b	Lodging at inns, eating at eateries... the world seems made so that everything needs money. Unless you are a lord, your monthly income alone will hardly be enough. There are three ways to earn money by your own efforts.
+help:211:0	Trading Local Goods
+help:211:1	Strike It Rich at the Mine!
+help:211:2	Take a Gamble at the Gambling Den!
+help:211:3	Quitting Partway Through
+help:212:t	Trading Local Goods
+help:212:b	A plodding way, but the surest. Local goods can be bought in the villages. Read the market and buy as cheaply as you can. Do not forget to haggle when you buy.\n\nGoods bought in a village can be sold at a merchant house in town. Naturally, you will make no profit unless you sell for more than you paid.
+help:212:0	Strike It Rich at the Mine!
+help:212:1	Take a Gamble at the Gambling Den!
+help:212:2	Quitting Partway Through
+help:213:t	Strike It Rich at the Mine!
+help:213:b	If you use the Special command at a mine, you can prospect for gold. With luck, you will make a great deal of money at one go. But one often hears rumours of cave-ins, so take great care. To try your luck at prospecting, you need Stamina of 40 or more.
+help:213:0	Take a Gamble at the Gambling Den!
+help:213:1	Trading Local Goods
+help:213:2	Quitting Partway Through
+help:214:t	Take a Gamble at the Gambling Den!
+help:214:b	Remember that a gambling den is a place for amusement and nothing more. Never think of earning money there. Do not get so carried away that you ruin yourself!
+help:214:0	Trading Local Goods
+help:214:1	Strike It Rich at the Mine!
+help:214:2	Quitting Partway Through
+help:215:t	Quitting Partway Through
+help:215:b	When you quit partway through, do not forget to save your data. Choose "Save" in the "System" command and your data is saved. Once the saving is done, end the game and rest up for next time.
+help:215:0	How to Use Commands

@@ -1,0 +1,81 @@
+8001dfd4	Ah, %s-dono.
+8001dfc0	Oh, %s-dono.
+8001dfac	Are you %s-dono?
+8001df9c	Are you %s-dono?
+800a7ec0	Karō
+800a7eb8	Councillor
+800110c4	To raise Koku, how much
+800110a4	To raise Sympathy, how much
+8001154c	I take my leave!!
+80011530	Oh dear, I just remembered urgent business
+80011580	Hey! That's dirty!!
+80011560	Wh-wait, I'm not done talking!
+80011594	(Heh heh... I can read your hand like a book)
+800115f0	First, I should like to hear how you see things
+800115cc	First I would hear your views
+80011630	Come, have a cup
+80011624	Here, have a drink
+80011658	Ah, many thanks
+80011644	Whoa, whoa, that's plenty...
+80011698	Then let us mash to decide it!!
+8001166c	Very well, a fair contest of mashing!
+800116d0	Bring it on!!
+800116b4	I won't lose at mashing!!
+800117f4	How about a joke?
+80011838	Whose hat is this? Holland on, it's mine!
+80011814	Did you hear? Next door built a wall.\nWall, I never!
+800a7f90	Thud
+80011868	Ha ha ha, my weariness is blown away!
+800118b0	Let us calm the mind now...
+8001188c	Cast off stray thoughts, sharpen the mind...
+80011ac4	I would like to press that point further
+80011aa8	Then let us go into more detail
+80011b24	(Heh, how about this?)
+80011af0	What's wrong? You seem to be in a cold sweat
+80011b68	Oh my, my stomach... this is bad
+80011b3c	Ugh, now that you mention it, my stomach... Hmm
+80011bc8	I thought this might happen, so I brought medicine
+80011b98	Be prepared and you need not worry, as they say
+80011c10	(Tch, he came prepared)
+80011bfc	Y-you think of everything
+80011c2c	Ugh, my stomach...\nI'll take that medicine
+80011c7c	Hm, the candle has burned short... Hey, bring a new candle!
+80011c58	(Hmm, he means to press slowly...)
+80011ce8	Ohhhh! It's welling up, it's welling up!
+80011cc0	Nnngh! My fighting spirit is up!
+80011d28	W-what!
+80011d14	What is the matter?
+80011d60	Phew, my shoulders are stiff... (crick, crack)
+80011d34	(Hm, he seems to have suddenly recovered)
+80011d90	I feel so... sle...epy... Zzz...
+80011db4	What will it be, what will it be?
+80013d7c	Tenchū!
+80013d6c	Absurd!
+8001cbf8	You don't seem to have any local goods.
+8001cc1c	You seem to have plenty of money.
+8001cc40	The current price of local goods is %d. How many will you sell?
+8001cc7c	(You have %d ryō)
+8001cc8c	I see.
+8001cc9c	Thank you very much.
+8001cd3c	Got good thing. You buy?
+8001cd60	No good thing. Come again.
+8001cd80	Special for you.\n%d ryō OK?
+8001cda4	Good thing is %s. You lucky man.
+8001cdcc	Too bad. Goodbye.
+8001d8b8	Quit the game?
+8001d8d0	This boat's for %s, sir. 20 ryō. Coming aboard?
+8001d908	This boat is bound for %s. Will you come aboard?
+8001d934	Well, well, that's not enough.
+8001da30	This is no place for the penniless.
+8001da58	Care to play, honoured guest?
+8001da78	Place your bets!
+8001da90	Press Cross to drop out.
+8001daac	Come again.
+8001dabc	You're in luck, guest.
+8001dad4	Bad luck, guest.
+8001dfe0	Welcome.
+8001dff4	What will you have?
+8001e010	Come again.
+8001e020	Oh, you poor thing.\nHere, eat this.
+8001e048	Good luck.
+8001e058	You're short of money, sir.

@@ -1,0 +1,132 @@
+# Graphics labels (tools/gfx.py): id<TAB>English ('|' = line break)
+# COMMAND.DAT buttons (36 x 15 inside)
+cmd.move	Move
+cmd.attack	Attack
+cmd.special	Special
+cmd.info	Info
+cmd.ideology	Ideology
+cmd.trust	Trust
+cmd.figures	Figures
+cmd.map	Map
+cmd.domain	Domain
+cmd.system	System
+cmd.help	Help
+cmd.normal	Normal
+cmd.bombard	Bombard
+cmd.charge	Charge
+cmd.powers	Powers
+cmd.persuade	Persuade
+cmd.meet	Meet
+cmd.ooku	Ōoku
+cmd.doctor	Doctor
+cmd.surrender	Surrender
+cmd.save	Save
+cmd.load	Load
+cmd.config	Settings
+cmd.troops	Troops
+cmd.study	Study
+cmd.kendo	Kendō
+cmd.orders	Orders
+cmd.trade	Trade
+cmd.inn	Inn
+cmd.comrades	Comrades
+cmd.quit	Quit
+# COMMAND.DAT status panel stat labels (12 x 13 each, numbers printed right after)
+stat.vision	VIS
+stat.learning	LRN
+stat.martial	MAR
+stat.rank	RNK
+stat.stamina	STA
+stat.spirit	SPI
+stat.goods	GDS
+stat.money	MON
+# COMMAND.DAT tabs (34 x 13, dark on light)
+tab.defend	Defend
+tab.intercept	Intercept
+# COMMAND.DAT vertical title plaques (14 px across): 将軍 藩主 老中 家老 (28 tall: '|' = upright 3x5 caps, a line per part), 奉行 重臣 (60 long, rotated, reads top to bottom)
+title.shogun	SHŌ|GUN
+title.daimyo	DAI|MYŌ
+title.roju	RŌ|JŪ
+title.karo	KA|RŌ
+title.bugyo	Magistrate
+title.jushin	Councillor
+# STKCARD.DAT debate cards (32 x 48; only ~19 px from the left show in the hand)
+card.sonno	Sonnō
+card.kinno	Kinnō
+card.tobaku	Tō-|baku
+card.kogi	Kōgi
+card.sabaku	Sabaku
+card.yuhan	Domain|Union
+card.taisei	Return|of|Power
+card.bakken	Shōgun|Power
+card.kobu	Court-|Shōgun|Union
+card.wagaku	Wa-|gaku
+card.yogaku	Yō-|gaku
+card.bugei	Martial|Arts
+card.kenjutsu	Sword-|man-|ship
+card.ryuha	School
+card.gakumon	Studies
+card.joho	Info
+card.kokunai	Japan
+card.sekai	World
+card.zokuji	Chores
+card.question	Ques-|tion
+card.answer	Ans-|wer
+card.claim	Claim
+card.rebuttal	Re-|but-|tal
+# STKPARTS.DAT はい / いいえ plates (36 x 13 inside)
+yn.yes	Yes
+yn.no	No
+# MAINETC.DAT inn meal signboards (word + price, 35 px wide)
+meal.fine	Fine
+meal.fine_price	10 ryō
+meal.plain	Plain
+meal.plain_price	5 ryō
+# MAINETC.DAT dice game: はる (= 張る, place a bet), 丁 / 半 (even / odd)
+dice.bet	Bet
+dice.even	Even
+dice.odd	Odd
+# MAINETC.DAT 決定 slip (12 px wide)
+btn.ok	O|K
+# START.DAT new-game headers (pixfont; questions <= 286 px, scenario lines <= 283 px)
+start.q_ideology	Which ideology will you play?
+start.q_scenario	Which scenario will you play?
+start.q_person	Who will you play as?
+start.scenario1	Dawn of a New Era     Ansei 5 (1858), 6/19
+start.scenario2	War of the Restoration     Bunkyū 3 (1863), 5/10
+start.sabaku	Sabaku
+start.sonno	Sonnō
+start.kogi	Kōgi
+# MAINETC.DAT 設定 = Settings window confirm button (26 px)
+set.done	Done
+
+# CARD.DAT study / dōjō cards: numerals 零 壱 弐 参 (study row s, dōjō row d) and the venues' card backs
+cards.s0	0
+cards.s1	1
+cards.s2	2
+cards.s3	3
+cards.d0	0
+cards.d1	1
+cards.d2	2
+cards.d3	3
+cards.hanko	Domain|School
+cards.kokugaku	Kokugaku
+cards.jugaku	Confucian
+cards.kokai	Navigation
+cards.ooku	Ōoku
+cards.rangaku	Rangaku
+
+# FGTPARTS.DAT Kendō bout: control legend (16 x 16 cells beside the button icons) and plates
+fgt.high	Hi
+fgt.mid	Mid
+fgt.low	Lo
+fgt.run	Run
+fgt.flee	Flee
+fgt.mash	Mash!
+# MAINETC.DAT stance plaques (Info > Powers, domain screens): 3x5 capitals, 30 px max (names need the room)
+stance.tobaku	TŌBAKU
+stance.kinno	KINNŌ
+stance.yuhan	UNION
+stance.taisei	RETURN
+stance.bakken	SHŌGUN
+stance.kobu	KŌBU

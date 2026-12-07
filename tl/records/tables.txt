@@ -1,0 +1,71 @@
+# Name tables: regions / cities, titles (ranks), ideologies, domains / provinces.
+# title: 幕臣 = Vassal (of the shogunate), 藩士 = Samurai (of a domain), 重臣 = Councillor;
+# ideology: 尊王 / 公議 / 佐幕 = Sonnō / Kōgi (government by council) / Sabaku.
+region:000	Tōhoku
+region:001	Shin'etsu
+region:002	Kantō
+region:003	Chūbu
+region:004	Kinki
+region:005	Chūgoku
+region:006	Shikoku
+region:007	Kyūshū
+region:008	Edo
+region:009	Kyōto
+region:010	Ōsaka
+region:011	Hagi
+region:012	Shimonoseki
+region:013	Kōchi
+region:014	Nagasaki
+region:015	Kagoshima
+title:000	Emperor
+title:001	Minister
+title:002	Gisō
+title:003	Courtier
+title:004	Shōgun
+title:005	Rōjū
+title:006	Magistrate
+title:007	Vassal
+title:008	Daimyō
+title:009	Karō
+title:010	Councillor
+title:011	Samurai
+title:012	Kaientai
+title:013	Shinsengumi
+title:014	Scholar
+title:015	Merchant
+title:016	Shishi
+title:017	Townsman
+title:018	Other
+ideology:000	Sonnō
+ideology:001	Kōgi
+ideology:002	Sabaku
+domain:000	Morioka
+domain:001	Sendai
+domain:002	Yonezawa
+domain:003	Aizu
+domain:004	Mito
+domain:005	Nagaoka
+domain:006	Fukui
+domain:007	Owari
+domain:008	Kuwana
+domain:009	Hikone
+domain:010	Uwajima
+domain:011	Tosa
+domain:012	Geishū
+domain:013	Chōshū
+domain:014	Kumamoto
+domain:015	Saga
+domain:016	Satsuma
+domain:017	Musashi
+domain:018	Ezo
+domain:019	Suruga
+domain:020	Yamashiro
+domain:021	Settsu
+domain:022	Hizen
+# stance: domain stances / goals (glossary "goal labels"): 勤王 倒幕 雄藩連合 大政奉還 幕権強化 公武合体
+stance:000	Kinnō
+stance:001	Tōbaku
+stance:002	Domain Union
+stance:003	Return of Power
+stance:004	Shogunate Power
+stance:005	Court-Shogunate Union

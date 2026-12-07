@@ -1,0 +1,80 @@
+80017ccc	What's all this? Why beat about the bush? Say it straight out, will you?
+80017c48	Unifying public opinion. You always say, Katsu-san, that if the shogunate and Court joined hands, the Western powers would be nothing to fear. Preach that to the people.
+80017bec	Bah, what a bother! Go and meet people one by one and persuade them? I'd be at it till doomsday!!
+80017ba4	Patient persuasion is the shortest road in the end. And you're the only one who can do it, Katsu-san.
+80017b68	Hmph, oh, very well. I'll let you talk me into it this once.
+80017af8	But persuasion takes strong Vision, Learning and Martial. Your Learning is fine, but your Vision and Martial are a little weak.
+80017ad8	Then what am I supposed to do?
+80017a68	There's a scholar's house in Edo that can raise your Vision. Go and look for it. As for Martial, train at a fencing dōjō in town.
+80017a5c	Hmm...
+80017a00	And it's good to have plenty of money. Find a mine and strike gold, and you'll be rich in no time.
+800179f0	Rich, eh?
+8001797c	But what matters most is gathering comrades. Find someone you like, go at them with trust persuasion and make them a comrade.
+8001795c	I'm happy as a lone wolf.
+80017920	That suits you, Katsu-san, but comrades come in handy for all sorts of things.
+80017900	Is that so? Then I'll think about it.
+800178e4	Do your best for Japan.
+800178cc	Right, leave it to me.
+800178c0	Saigō-don.
+800178ac	What is it, my lord?
+80017824	The shogunate signed trade treaties with foreign lands, and Ii Naosuke had Lord Iemochi made shōgun. I had thought Lord Hitotsubashi Yoshinobu the better choice.
+800177fc	I have lost the will to live.
+8001779c	How faint-hearted! You, my lord, are hailed as the wisest ruler in all Japan. You must not lose heart over a thing like this.
+800a841c	Hmm.
+8001776c	You need only go about the country persuading people of your Kōgi ideology, my lord.
+80017760	Persuasion, is it...
+8001770c	Fortunately your Learning is more than sufficient, my lord. You need only raise your Vision and Martial, then set out to persuade.
+800176e8	Where can I raise my Vision?
+8001769c	Ogata Kōan-sensei is in Ōsaka. You should pay him a visit.
+80017690	And Martial?
+8001766c	You can train here in this Satsuma castle.
+80017660	I see.
+80017600	Besides, as a lord you lack nothing in rank. But travelling all over Japan alone would be hard.
+800175e0	Then what should I do?
+80017598	Win comrades by trust persuasion. They will help you, my lord.
+8001757c	Saigō-don, I am obliged to you.
+80017514	Over these past few years the shogunate has shown the world it is not of one mind, over the shōgun's successor and over the commercial treaty with America.
+800174d4	We must somehow work to restore its authority, but...
+800174c8	Lord Yoshinobu.
+800174a8	Why, is that not Lord Hotta?
+80017434	I have been listening from the corner. Sharp as ever, Lord Hitotsubashi: you worry over public opinion at home for the sake of the shogunate's authority, do you not?
+80017400	Indeed. But what is to be done...
+800173cc	Why not go about the land and preach your own views, Lord Yoshinobu?
+800173b4	My own views...
+80017330	Indeed. You would persuade the people. You excel in funds, Learning and Martial alike. Use that strength and by all means go about persuading.
+800172d8	Only, do not forget that no amount of funds, Learning or Martial is ever quite enough.
+80017290	I do not think my talents sufficient. I would train further before I set out to persuade.
+80017234	Then I hear there is a scholar's house in Edo that teaches Dutch learning. Why not pay it a visit?
+80017224	I am obliged to you.
+800171dc	Ever since our domain's founder Hoshina Masayuki, the Aizu Domain has made it its creed to serve the main Tokugawa house with loyalty.
+8001716c	Yet now the shogunate's authority wavers, and all Japan blames its weak foreign policy and cries for its fall and for sonnō. Shameful.
+80017100	My lord, though I lost to the Tairō Ii Naosuke over the question of the shōgun's successor, I have not given up my ambitions. Nor have you, I am sure.
+800170c4	Indeed. I shall remain loyal to the Tokugawa shogunate to the last.
+80017094	Then how would it be to preach your lordship's views to the world?
+8001707c	Hm. A speaking tour, is it...
+8001704c	Indeed. You would persuade the people of the world.
+80017034	Could I really do it?
+80016fec	Let me see. First, build up your Vision, Learning and Martial. They are the basis of persuasion.
+80016fcc	Where can I build up my Vision?
+80016f9c	Try visiting a Dutch scholar's house in Edo or Ōsaka.
+80016f90	Dutch learning, is it...
+80016f50	It would also be well to win comrades by trust persuasion, to work alongside you.
+80016f38	Tanomo, I am obliged to you.
+80016eac	Installing Lord Iemochi as 14th shōgun, the treaty with America: I did it for the Tokugawa's security and Japan's peace. Why does everyone criticise it?
+80016e40	One thing I can say: because of what you did, Lord Ii, the shogunate has come to look weak, a shogunate that bows even to the Western powers.
+80016dfc	Oguri-dono! Far from weakness, it was an act to win back the shogunate's power!
+80016dac	Then why not preach that view of yours, Lord Ii, to everyone? Surely the misunderstanding would then be cleared up.
+80016d84	Why should I, the Tairō, go to such trouble...
+80016d10	No, do not rest content with being Tairō. Travel the provinces and preach that the shogunate's authority has not yet declined.
+800a8414	Hm.
+80016ca4	Fortunately you have ample funds, Lord Ii. But you should build up the Vision, Learning and Martial that persuasion needs to some degree.
+80016c7c	Where can I build those up?
+80016c10	Vision can be built at a Dutch scholar's house in Ōsaka or Edo. For Learning and Martial, you need only use your power as a lord.
+80016bf0	There is one more important thing.
+80016b58	Make comrades. Alone, my lord, there is a limit to how far you can preach across all Japan. So win comrades by trust persuasion and have them help you. They will prove useful.
+80016b34	I see. Well then, I shall give it a try...
+8001abf8	Ōkubo-san, Chōshū has actually gone and put jōi into practice.
+8001abe8	So it has.
+8001ab9c	Reprisals from the foreign powers are now unavoidable. Chōshū has been rash indeed.
+8001ab80	Reprisal attacks are a fearful thing.
+8001ab44	Satsuma cannot just stand by and watch this happen.

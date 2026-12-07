@@ -1,0 +1,82 @@
+8001256c	Hear my opinion.
+80012544	Well? Do you think you can beat me?
+80012528	I'll persuade you or die.
+800124e4	Gladly! It is by crossing swords in debate that we benefit one another.
+800124bc	My learning will make short work of you.
+80012490	Ignorance is the most fearful thing of all.
+80012460	I'm one to use my fists before my mouth. Be warned.
+80012440	Interesting. Let me hear it, then.
+80012428	I am Saigō.
+80012408	Well now, let's debate ideology.
+800123e4	What is it? Something to say to me?
+800123c4	I'll drum the right ideas into you.
+800123b8	............
+80012398	Can you resist my charm?
+80012374	Win my trust, if you can.
+80012348	I simply must have your trust.
+8001231c	Let me hear in full what you have in mind.
+80012308	Trust in me.
+800122e8	Come, let me hear you speak.
+800122c4	You belong among our comrades.
+800122a4	Argue with reason, and I'll listen.
+8001227c	Well? Won't you hear me out?
+80012264	Something to say to me?
+8001224c	Trust me and follow me.
+80012228	Win my trust? You're far from ready!
+800a81e4	Heh heh.
+800a81d8	Phew.
+800a81d0	Ho ho.
+800125dc	You lack training.
+800125c4	That's the way of it.
+800125a4	Yes, yes, quite so! Ha ha ha!
+80012588	That's how it is. Understood?
+80012680	Hmm, I have no card to play.
+80012668	..... (asleep)
+80012648	M-my belly hurts... I can't...
+80012638	Spirit too low.
+80012628	Low Stamina.
+8001260c	I thought mashing would win...
+800125f4	This topic is too difficult.
+8001330c	It seems you understood what I said.
+800132f4	Hmm, I've lost.
+800132d0	Let this mend your thinking!
+800132a4	Could my... could my own thinking be mistaken?
+8001325c	Indeed, you have a point. Then I shall change my views with good grace.
+80013238	Have you reconsidered a little?
+80013220	I-I learned something.
+80013208	Some days are like this.
+800131f4	You outmatch me.
+800131cc	I'll follow your lead and change my views!
+800131ac	Ho ho ho, I win!
+80013198	I-I have lost.
+80013174	No match for me! Return when ready.
+80013144	I have never met your like. What a fearsome man!
+80013110	How shallow I was. I shall mend my thinking from now on.
+800130f4	You seem to have reconsidered.
+800130dc	Your words humble me.
+800130ac	Do you see? Then you should change your views.
+80013080	Hmm, I shall look at myself anew.
+80013048	I am deeply moved! Please continue to guide me!
+80013024	My passion got through, it seems.
+80013010	Now I understand.
+80012fec	Ho ho, well, that's how it is.
+80012fd0	I truly understand now.
+80012f98	You are right. I have changed my views.
+80012f80	So you understood me?
+80012f5c	I see, one could think that way too.
+80012f24	Ah, I'm glad. It was truly good to talk with you.
+80012eec	Today I heard a most interesting story.
+80012ec4	My eyes are opened. My thinking is out of date.
+80012eb0	Well? Do you see?
+80012e88	Hmm... I've been talked round.
+80012e54	Learn from this! Never forget the shōgun's favour!
+80012e28	What, is my way of thinking no good any more...?
+80012de8	Kondō's eyes are opened. I cast aside my old thinking!
+80012dc4	You are a most reasonable man.
+80012dac	That was a blunder.
+80012d78	You're the man I took you for. Our minds are as one!
+80012d64	M-my charm...
+80012d44	You seem to trust me a little now.
+80012d2c	Next time, for certain.
+80012d14	A most worthwhile day.
+80012d04	Ugh......

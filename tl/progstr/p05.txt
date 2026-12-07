@@ -1,0 +1,91 @@
+80010f18	But after 200 years of isolation, Japan
+80010ef0	had no strength to drive off the Western
+80010ec4	powers. Against such overwhelming
+80010e98	military might, Japan was made to see
+80010e6c	their power at first hand. Yet from this
+80010e54	struggle a new Japan will set out.
+80010e28	Then the anti-shogunate camp's new army,
+80010e00	on the Court's orders, routed shogunate
+80010de0	forces everywhere. The shogunate fell.
+80010db4	Under outstanding leaders, Japan then
+80010d90	advanced steadily toward a modern state.
+80010d64	The struggle between the domains and the
+80010d38	shogunate eased for a time, but in the
+80010d18	end they clashed; war again swept Japan.
+80010cec	It was also a contest among the Western
+80010cdc	powers eyeing Japan's concessions.
+80010cb4	Now no one is left to hold them back...
+80010c8c	With the Return of Rule to the Emperor,
+80010c70	politics fell into turmoil for a while.
+80010c44	But Japan then grew into a modern
+80010c34	constitutional state.
+80010c0c	And behind it stood men who strove on
+80010bec	toward the dawn of Japan.
+80010bc0	The shogunate weathered the crisis, but
+80010bb0	its treasury was empty.
+80010b84	Arming on borrowed money, the shogunate
+80010b68	felt Western pressure steadily grow.
+80010b40	At last Japan's very survival as a
+80010b28	nation was at stake.
+80010afc	For a time the shogunate seemed to regain
+80010ad0	its authority, but hidebound councillors
+80010ab4	could never pull it through the crisis.
+80010a88	Real power passed by degrees to the
+80010a5c	able leaders of the great domains, and
+80010a38	Japan moved slowly towards a new age...
+80010a0c	The anti-shogunate side, with iron will,
+800109e0	overthrew the shogunate by force. In one
+800109c4	way a dawn, but the price was too high.
+80010998	War sapped the nation's strength, and
+8001097c	Japan came under the Powers' influence.
+80010954	The road to a modern state is endless.
+800871e4	1858, 19th day of the 6th month: the Tokugawa shogunate concludes the Treaty of Amity and Commerce with the American Consul General Harris. An unequal treaty: it opens ports to trade, opens Edo and Ōsaka to merchants, grants consular jurisdiction and fixes tariffs one-sidedly.
+80087294	The 13th shōgun, Tokugawa Iesada, dies of illness. Lord Tokugawa Yoshitomi of Kishū, backed by Ii Naosuke and others, becomes the 14th shōgun and takes the name Tokugawa Iemochi.
+80087304	Shimazu Nariakira, lord of Kagoshima and a supporter of the Union of Court and Shogunate, dies.
+8008732c	Emperor Kōmei issues a secret edict rebuking the shogunate for signing the US treaty without imperial assent.
+80087368	The Ansei Purge begins: Tairō Ii Naosuke suppresses the great-domain lords, court nobles and retainers who opposed the treaty and the choice of Tokugawa Iemochi as shōgun. It only inflames the sonnō-jōi movement.
+8008741c	Yoshida Shōin is imprisoned and executed.
+8008743c	Hashimoto Sanai is imprisoned and executed.
+8008745c	Cholera, thought to have begun in Kanagawa and Shizuoka, rages. People call it "the Black Ships' souvenir".
+800874c0	The Tairō begins to crush all who oppose his rule. His hand reaches even the jōi court nobles.
+80087508	Under the US treaty, Kanagawa (Yokohama) and Nagasaki are opened as ports.
+80087540	Andō Nobumasa becomes Rōjū.\nAfter the Sakuradamon Incident he rises to chief Rōjū and pursues the Union of Court and Shogunate.
+8008758c	Ii Naosuke is assassinated outside the Sakurada Gate of Edo Castle by rōnin of Mito and Satsuma, angered by the US treaty and the Ansei Purge.\nThe shogunate's authority begins to collapse.
+80087630	The era name changes to Man'en.
+80087644	As exports surge, production and distribution fall into confusion. To check soaring prices, the shogunate decrees that five goods (grain, lamp oil, wax, cloth and raw silk) be shipped to Edo first.
+800876d0	As a step towards the Union of Court and Shogunate, meant to bring about expulsion of the foreigners and cancellation of the treaties, the Court permits Princess Kazunomiya, sister of Emperor Kōmei, to wed the shōgun Tokugawa Iemochi.
+80087754	Heusken, a Dutchman and interpreter at the US legation, is assassinated by Satsuma jōi samurai. Having also served Harris, he was a target of the jōi radicals who opposed the US treaty.
+80087800	The Russian ship Posadnik lands on Tsushima for repairs and clashes with the islanders.
+80087848	The era name changes to Bunkyū.
+8008785c	Kuze Hirochika is appointed Rōjū.
+8008787c	Because the Court agreed to the marriage on condition that foreign relations end within ten years, the shogunate asks the Powers to postpone opening Niigata and Hyōgo.
+800878f8	Angered by British minister Alcock's journey along the Tōkaidō, 14 Mito rōnin attack the temporary British legation at Tōzen-ji in Takanawa, Edo. The shogunate settles by paying 10,000 dollars and promising to build legations.
+80087994	Under British pressure, the Russian ship Posadnik leaves Tsushima.
+800879d0	The Sakashitamon Incident: Rōjū Andō Nobumasa is attacked by Mito rōnin.
+80087a0c	Andō Nobumasa is dismissed as Rōjū.
+80087a2c	Itakura Katsukiyo is appointed Rōjū.
+80087a4c	Princess Kazunomiya, sister of Emperor Kōmei, weds the 14th shōgun, Tokugawa Iemochi.
+80087a78	Lord %s of Fukui is appointed\nChief Political Councillor and, with the shōgun's guardian Hitotsubashi Yoshinobu, drives shogunate reform.
+80087acc	Lord %s of Aizu is appointed\nProtector of Kyōto and works for the Union of Court and Shogunate in a Kyōto seething with sonnō-jōi activity.
+80087b20	Samurai of Satsuma kill and wound Englishmen who disturbed the procession of Lord Shimazu Hisamitsu: the Namamugi Incident.\nSatsuma refuses to hand over the culprits, so next year Britain bombards Kagoshima: the Anglo-Satsuma War.
+80087bb0	The Ashikaga Statues Incident: the heads of wooden statues of the first three Ashikaga shōguns are cut off and put on display.
+80087bd4	The Shinchōgumi, formed to suppress sonnō-jōi shishi, splits, and Serizawa Kamo, Kondō Isami and others form the Shinsengumi.
+80087c3c	Chōshū enforces expulsion: it fires on American, French and Dutch ships passing Shimonoseki in turn.
+80087c94	In reprisal for the Namamugi Incident, Britain bombards Kagoshima: the Anglo-Satsuma War breaks out!
+80087cd0	The Anglo-Satsuma War ends. Satsuma samurai realise that expelling the foreigners by force is impossible.
+80087d08	The Coup of the 18th of the 8th month: sonnō-jōi court nobles who planned to raise an anti-shogunate army on the Emperor's visit to Yamato are driven from Kyōto.
+80087d74	The era name changes to Genji.
+80087d88	Angered that expulsion keeps being put off, the Tengu Party, Mito sonnō-jōi men, rises in arms at Mount Tsukuba. After bloody fighting they are pursued by the shogunate and routed.
+80087df4	The Shinsengumi attack sonnō-jōi shishi gathered at the Ikedaya inn on Sanjō in Kyōto, leaving many dead (the Ikedaya Incident).
+80087e54	A combined fleet of Britain, America, France and the Netherlands attacks Chōshū from the Shimonoseki Strait and wipes out the coastal batteries. Spurred by this, Chōshū's sonnō-jōi men give up expulsion and turn to overthrowing the shogunate.
+80087ee4	The era name changes to Keiō.
+80087ef8	Britain, America, France and the Netherlands decide not to interfere in Japan's civil strife.
+80087f3c	Ogasawara Nagamichi becomes Rōjū and, without the shōgun Iemochi's leave, pays Britain the Namamugi indemnity.
+80087f8c	The four-power fleet anchored in Ōsaka Bay demands the opening of Hyōgo from the Court and shogunate.
+80087fd8	Through Hitotsubashi Yoshinobu's efforts the shogunate wins imperial assent to the Ansei treaties with five nations, but not to opening Hyōgo.
+8008803c	Tokugawa Iemochi dies of illness, and Hitotsubashi Yoshinobu formally becomes the 15th shōgun, Tokugawa Yoshinobu.
+8008807c	Emperor Kōmei dies. His heir, Prince Mutsuhito, accedes and becomes Emperor Meiji.
+800880c8	After talks between the shōgun Tokugawa Yoshinobu and the Regent Nijō Nariyuki, imperial assent to opening Hyōgo is given.
+80088108	The shogunate sets up domestic produce exchanges in Edo and Ōsaka.
+8008812c	"Ee ja nai ka" breaks out from pilgrimages in the villages. The anti-shogunate side exploits the craze to throw the shogunate into disorder and seize power.
+800881a4	The era name changes to Meiji.

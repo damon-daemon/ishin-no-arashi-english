@@ -1,0 +1,132 @@
+help:300:t	How to Use Commands
+help:301:t	How to Use Commands
+help:301:b	To get ahead in the game, you must know thoroughly what you are able to do. Here I shall explain the many commands used in the game, sorting them into three kinds: figure, domain troops and domain government.
+help:301:0	Figure Commands
+help:301:1	Domain Troop Commands
+help:301:2	Domain Government Commands
+help:301:3	Know Your Data
+help:302:t	Figure Commands
+help:302:b	These are the most basic commands for advancing the game, and you may carry out four of them in a day.
+help:302:0	Move
+help:302:1	Attack
+help:302:2	Persuade
+help:302:3	Info
+help:302:4	Orders
+help:302:5	Special
+help:302:6	Domain Troop Commands
+help:303:t	Move
+help:303:b	From the movement range displayed, choose the point you wish to move to. Mind you, stepping onto the next map or going in or out of a town ends the day, so take care.\n\nMoving costs Stamina, and how much depends on the terrain. Also, once your Stamina is used up, you cannot move for the rest of that day.
+help:303:0	Attack
+help:304:t	Attack
+help:304:b	When another figure stands on your own point or one next to it, you may use the Attack command. Mind you, a figure inside a castle cannot be attacked.\n\nWhen you attack or are attacked, the screen changes and the fight begins. Each time you are hurt in battle, your maximum Stamina falls. If your Stamina reaches 0, it is game over.
+help:304:0	Persuade
+help:305:t	Persuade
+help:305:b	The Persuade command offers persuasion and meetings. Persuasion itself comes in two kinds, "ideology persuasion" and "trust persuasion". Use whichever suits your purpose.
+help:305:0	Ideology Persuasion
+help:305:1	Trust Persuasion
+help:305:2	Meet
+help:305:3	Info
+help:306:t	Ideology Persuasion
+help:306:b	Ideology persuasion is aimed at a figure who believes in a different ideology. If it succeeds, the ideology your opponent believes in grows weaker. After a few successes, the opponent's ideology changes, and they come to believe in the same ideology as you.
+help:306:0	Trust Persuasion
+help:306:1	The Wall of Rank
+help:306:2	Meet
+help:306:3	Info
+help:307:t	Trust Persuasion
+help:307:b	Trust persuasion is aimed at a figure who believes in the same ideology as you. If it succeeds, you gain trust from your opponent. Persuade a few times until the trust reaches 80 or more, and your opponent will become devoted to you. Then, if you wish, you can make them your comrade.
+help:307:0	The Wall of Rank
+help:307:1	Meet
+help:307:2	Ideology Persuasion
+help:307:3	Info
+help:308:t	The Wall of Rank
+help:308:b	Whom you may persuade is decided by rank. If the other is of your own domain, you can persuade figures up to 2 ranks above you; if of another domain, up to 1 rank above.\n\nOnce you have gained 40 or more trust from a figure you can persuade, you become able to persuade the figures of the next rank up.
+help:308:0	Meet
+help:308:1	Info
+help:309:t	Meet
+help:309:b	If you meet a figure whose Vision is higher than yours, you can raise your own Vision, you see.
+help:309:0	Ideology Persuasion
+help:309:1	Trust Persuasion
+help:309:2	Info
+help:310:t	Info
+help:310:b	This command is for looking up all manner of information. Rather than have me chatter on, you had best see for yourself with your own eyes.
+help:310:0	Orders
+help:311:t	Orders
+help:311:b	This command gives orders to your domain troops and comrades. You can decide whether the troops deploy or wait, and you can dismiss a comrade.
+help:311:0	Domain Troops
+help:311:1	Comrade
+help:311:2	Special
+help:312:t	Domain Troops
+help:312:b	When domain troops are not in use, you can set them to "Wait", and when they are needed, to "Deploy". Leave them on "Wait" and you need not enter a command for them each time, which saves you a deal of trouble.
+help:312:0	Comrade
+help:312:1	Special
+help:313:t	Comrade
+help:313:b	Here you can dismiss a figure who is now your comrade. Think long and hard before you do it, mind you. It is too late for regrets afterwards.
+help:313:0	Domain Troops
+help:313:1	Special
+help:314:t	Special
+help:314:b	What the Special command does differs with the place where you use it. Press the Triangle button on the spot and a detailed explanation of its use will appear, so do try it, by all means.
+help:314:0	Domain Troop Commands
+help:315:t	Domain Troop Commands
+help:315:b	If the player's rank is that of a lord, or if you have won the devotion of some domain's lord, you may use domain troops. They have a 1st Unit, which does not move but sticks to defence, and a 2nd Unit, which can move and attack.\nAs with the figure, you may give commands four times a day.
+help:315:0	Move
+help:315:1	Attack
+help:315:2	Info
+help:315:3	Move
+help:316:t	Move
+help:316:b	From the movement range displayed, choose the point you wish to move to. Mind you, stepping onto the next map or going in or out of a town ends the day, so take care.
+help:316:0	Attack
+help:317:t	Attack
+help:317:b	When other domain troops stand on your own point or one next to it, you may use the Attack command.\n\nThere are four ways for domain troops to attack. Size up the enemy's situation and attack accordingly.
+help:317:0	Normal
+help:317:1	Bombard
+help:317:2	Charge
+help:317:3	Call to Surrender
+help:317:4	Info
+help:318:t	Normal
+help:318:b	The ordinary way of attacking.
+help:318:0	Bombard
+help:318:1	Charge
+help:318:2	Call to Surrender
+help:318:3	Info
+help:319:t	Bombard
+help:319:b	A powerful attack with cannon. The effect is great, but each use lowers your Arms.
+help:319:0	Normal
+help:319:1	Charge
+help:319:2	Call to Surrender
+help:319:3	Info
+help:320:t	Charge
+help:320:b	When you wish to attack fiercely, use the Charge command. You lose many soldiers, but the greater the gap in soldiers between you and the enemy, the stronger your attack becomes.
+help:320:0	Normal
+help:320:1	Bombard
+help:320:2	Call to Surrender
+help:320:3	Info
+help:321:t	Call to Surrender
+help:321:b	If you have a great advantage in soldiers and your unit is superior in ability, you might also try a call to surrender. It is the command for urging the enemy to give in, you see.
+help:321:0	Normal
+help:321:1	Bombard
+help:321:2	Charge
+help:321:3	Info
+help:322:t	Info
+help:322:b	This command is for looking up all manner of information on domain troops and domains. Rather than have me chatter on, you had best see for yourself with your own eyes.
+help:322:0	Domain Government Commands
+help:323:t	Domain Government Commands
+help:323:b	If the player's rank is that of a lord, or if you have won the devotion of some domain's lord, you may carry out domain government once a month. Domain government can be broadly divided into three kinds of work.
+help:323:0	Internal Affairs
+help:323:1	Military Affairs
+help:323:2	Appointments
+help:323:3	Know Your Data
+help:324:t	Internal Affairs
+help:324:b	With internal affairs you can raise koku and the Sympathy of the people. Koku affects your income, and Sympathy affects the strength of your troops, so you can neglect neither. How much money to spend, though, is entirely up to you.
+help:324:0	Military Affairs
+help:324:1	Appointments
+help:324:2	Know Your Data
+help:325:t	Military Affairs
+help:325:b	With military affairs you can raise the number of soldiers and their Arms and Training. All of these bear on your troops' attacks. Be prepared and you need not worry, as they say.
+help:325:0	Appointments
+help:325:1	Internal Affairs
+help:325:2	Know Your Data
+help:326:t	Appointments
+help:326:b	With appointments you can change the house elders and councillors. You might even demote someone whose ideology is greatly at odds with the domain's.
+help:326:0	Internal Affairs
+help:326:1	Military Affairs
+help:326:2	Know Your Data

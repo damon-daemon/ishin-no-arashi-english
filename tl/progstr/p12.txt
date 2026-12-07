@@ -1,0 +1,82 @@
+80019178	I have to do something...
+80019160	Saigō, what is it?
+80019100	Ōkubo-san! Well, from what I hear, the shogunate's timid diplomacy has ended in a trade treaty with America.
+800190a8	And they say our lord, Lord Nariakira, has sided with Lord Hitotsubashi Yoshinobu and defied the Tairō, Lord Ii Naosuke, earning his ill will...
+80019068	So you, dutiful as ever, are agonising over what you yourself can do. Is that it?
+80019034	That's it. What can a man of low rank like me do?
+80018ff4	How about spreading your ideas, Saigō, all through Satsuma, no, all over Japan?
+80018fd4	What? Spread my ideas around?
+80018f74	Yes. You hold a fine belief, the Sonnō ideology. Go round persuading people of it.
+80018f48	But what exactly must I do to persuade someone?
+80018ecc	Well, to persuade someone you need some Vision, Learning and Martial strength, so you can answer whatever topic comes up.
+80018ebc	I see...
+80018e68	So, to raise your Learning and Vision, you should study at Ogata Kōan-sensei's Tekijuku in Ōsaka.
+80018e48	Ogata Kōan-sensei's place in Ōsaka, is it?
+80018e38	There is more.
+80018e2c	What is it?
+80018dec	You never know when or who might attack you. These are dangerous times.
+80018dc4	For that I can train at a Satsuma dōjō.
+80018da4	Quite right. But, you see...
+80018d84	Well, out with it.
+80018d10	We are both of low rank. So win the trust of our lord, Shimazu Nariakira, and have him entrust you with the domain's affairs.
+80018cfc	Entrusted with the domain's affairs?
+80018c74	Yes. That is when you will rise in the world: lift your rank all the way to house elder. Then even the lords of other domains will listen to your persuasion.
+80018c4c	I see, raise my own rank as well...
+80018c20	Do your best, Saigō-don. I shall be cheering you on.
+80018c04	Understood. I am grateful.
+80018b74	How weak the shogunate is! And it is all the fault of the Tairō, Ii Naosuke. That man signed a trade treaty with America on his own, without even the Court's permission...
+80018b48	Kogorō, there is no use complaining here.
+80018b18	Sakuma Shōzan-sensei, then what would you have this Katsura Kogorō do?
+80018ad8	Spread this concern of yours for the country far and wide, and gather more comrades who share it.
+80018ab4	How should I spread it?
+80018a48	Travel the whole country and persuade people with your own ideas. For that, first acquire the knowledge needed for persuasion (Vision and Learning).
+800189e4	And take care of your funds too. Studying and travelling the country both cost money. Understood?
+800a8424	Yes.
+80018954	Then all that is left is to persuade. Win men of worth who share your ideology as comrades by trust persuasion. They will serve you faithfully.
+80018940	Trust persuasion, I see.
+800188ac	Yes. And as your rank is low, some will not listen to your persuasion. Then make Chōshū's house elders your comrades and leave it to them. Understood?
+80018858	Thank you, sensei. I, Katsura Kogorō, will fill all Japan with the Sonnō ideology.
+8001883c	Spoken like a true pupil of mine.
+800187d0	How pitiful the shogunate is! Yielding to American pressure and concluding a trade treaty is the act of a fool. The world is coming to an end.
+800187b4	Shōin, what are you lamenting?
+80018748	Nothing, sir. I was lamenting how shamefully feeble the shogunate is. I wonder whether there is something I can do...
+800186c4	You have the Shōka Sonjuku, do you not? Preach the path you believe in (your ideology) to others, and make it an ideology great enough to topple the shogunate.
+800186a0	Preach the path I believe in... is that it?
+80018654	Yes. But there are a few points to watch for when persuading, so mind them.
+800185ec	First, strike it rich at a mine. That will settle your funds. Next, go to Ogata Kōan's house in Ōsaka and acquire Vision.
+800185d0	Ogata Kōan-sensei in Ōsaka, I see.
+80018558	Also train your Martial strength at the dōjō in Hagi. Do not persuade anyone until your Vision and Martial strength have risen. Until then you are in training.
+80018548	Understood.
+800184c4	When your training is done, you may finally begin persuading. However, a daimyō and the like will not listen to you, so make many comrades and have them help you.
+800184b4	Comrades, sir...
+80018480	Yes. They will surely serve you faithfully.
+80018450	Understood, sensei. I shall do all in my power.
+8001843c	Hey there, Takechi-san.
+80018420	Ryōma! What is it?
+800183ec	Have you heard that the shogunate signed a trade treaty with America?
+800183bc	I have. What a truly useless shogunate it is.
+8001837c	I'm thinking I ought to do something myself, here and now.
+8001830c	Ryōma, you have a charm that draws people to you, so you should go round telling everyone about the Kōgi ideology you believe in.
+800182f8	Persuade people, you mean?
+80018298	That's it. Shogunate or Court, if they join forces we can beat even America. Tell people that.
+80018288	Understood.
+80018260	But there are things to be careful about.
+800181c4	Plenty of people in this world are better than you. To persuade them, raise your Vision, Learning and Martial values, or they will easily overturn your persuasion.
+800181a0	Where can I train those?
+80018138	Go to a scholar's house that raises Vision and study there. Your Martial strength is already good, so a fair amount will do.
+80018118	Is there really such a scholar?
+800180a0	Rumour has it there is a man called Ogata Kōan-sensei in Ōsaka. And in Edo there is a scholar's house that raises Vision, though I forget the name.
+80018084	I'm getting excited now!
+80018058	Ryōma, are you not forgetting something important?
+8001804c	What is it?
+80017fec	Who was it that boasted of forming a company with his Tosa friends and kindred spirits?
+80017fc8	It was me. I'm the one who said it.
+80017f84	Then do not forget to gather comrades and form the company.
+80017f78	Understood.
+80017f38	And be very careful with money. Once the money is gone, that is the end of it.
+80017eec	Thank you, Takechi-san. I will manage somehow. Wait for good news.
+80017ea8	I'm in the shogunate's pay, but I don't like what it's doing these days.
+80017e6c	Now, Katsu-san, you mustn't say such things. It's not like you.
+80017e18	But come on: the Tairō, Ii Naosuke, deciding everything on his own. Doesn't that get under your skin?
+80017da4	And over these incidents, criticism of the shogunate is pouring in all over Japan. What're they going to do, eh? The whole lot of them!
+80017d28	Hot-tempered as ever, Katsu-san. But there's a great deal you'll have to do, and do well, for the shogunate's sake.

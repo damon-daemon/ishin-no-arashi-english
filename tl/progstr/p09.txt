@@ -1,0 +1,62 @@
+80013ee0	Road
+80013ed4	Village
+80013ec8	Town
+80013ebc	Port
+80013eb0	Grassland
+80013ea4	Castle
+80013e98	Mine
+80013e8c	Checkpoint
+80013e80	Mountain
+80013e74	Sea
+80013e68	High Peaks
+80013e5c	Shrine
+80013e50	Temple
+80013e44	Inn
+80013e38	Scholar's House
+80013e2c	Dōjō
+80013e20	Merchant
+80013e14	Residence
+80013e08	Palace
+80013dfc	Shinsengumi HQ
+80013df0	Pleasure Qtr
+80013de4	Home
+80013dd8	Domain School
+80013dcc	Eatery
+80013dc0	Gambling Den
+80013db4	Doctor
+80013da8	Foreign Firm
+80013d9c	Naval School
+80013f9c	Sells Goods
+80013f8c	Gold Vein
+80013f7c	No Entry
+80013f6c	Stamina+Spirit
+80013f5c	Raises Martial
+80013f4c	Buys Goods
+80013f3c	Sonnō/Kōgi!
+80013f2c	Restores Spirit
+80013f1c	Learning, Kōgi
+80013f0c	Dice Gambling
+80013efc	Fine Goods
+80013eec	Vision etc. Up
+800a831c	Matsumae
+800a8314	Aomori
+800a830c	Noda
+800a8304	Chōshi
+800a82fc	Niigata
+800a82f4	Edo
+800a82ec	Ogi
+800a82e4	Kashiwazaki
+800a82dc	Shimoda
+800a82d4	Wajima
+800a82cc	Tsuruga
+800a82c4	Miyazu
+800a82bc	Akashi
+800a82b8	Sakai
+800a82b0	Izumo
+800a82a8	Tosa
+800a82a0	Shimonoseki
+800a8298	Okayama
+800a8290	Imabari
+800a8288	Nagasaki
+800a8280	Kokura
+800a8278	Kagoshima

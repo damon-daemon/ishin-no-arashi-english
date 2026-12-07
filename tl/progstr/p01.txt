@@ -1,0 +1,112 @@
+800113a4	's stance\nchanged from %s
+8008b7c8	-
+800113b4	to %s.
+800113c8	-dono, your comrade\n
+800a7f0c	 
+800a7f08	 
+800113d4	%shas died.
+80011520	.........
+80011ddc	Hmm, hmmm...
+800a7ffc	's trust toward 
+80011e90	 is now %d.
+800a8000	 became devoted to 
+80011eac	.
+80011ebc	However, no greater trust was gained.
+80011eec	's %s grew stronger.
+80011f04	's ideology became %s.
+80011f1c	's %s grew weaker.
+80011f34	But it had no effect.
+80011f54	But it made no difference.
+80011f84	 could not be persuaded.
+80011f9c	It had no effect.
+80011fb4	 was persuaded.
+80011f74	 is won over.
+80088a18	-
+800a8018	vs
+800a801c	at
+800a8020	Result
+800a8028	Cards
+800a8034	Rank gap
+800a803c	-
+800a8044	Skill gap
+800a804c	Mash gap
+800a8054	Winner
+800a805c	Loser
+800a8064	Effect
+80012058	Ignored
+80012064	Draw
+800a806c	Cards: %d
+800a807c	Sta
+800a8080	Spi
+800a8084	Martial
+800a808c	Learning
+800a8094	Vision
+800a809c	: %s
+80012158	Choose a figure to delete.
+80012178	Cancelled.
+80012188	18%d, month %d:\n
+80012198	 formed the Kaientai.
+800121b0	: make him your comrade?
+800121c4	Let us work together.
+800a81ec	%4d men
+800a81f8	Stance
+800a8200	Training
+800a8208	Arms
+800a8210	Sympathy
+80013cd8	 has launched an attack!
+80013cf4	What will you do?
+80013d0c	Take that!
+80013d1c	Farewell!
+80013d28	Curse him, he's quick on his feet!
+800a823c	Wait!
+800a824c	vs
+800a8250	at 
+800a8258	MAR
+80013fbc	's current location
+800a8330	Sonnō
+800a8338	Kōgi
+800a8340	Sabaku
+800a8348	Shogunate land
+80013fc8	Troop Info
+800a8350	%4d men
+80013fd4	No domain troops
+800a8358	Stance
+800a8360	Training
+800a836c	Arms
+800a8374	Sympathy
+800a837c	-bound
+80013fe4	Sabaku rises
+80013ff4	Sonnō rises
+80014004	Vision rises
+80014014	No one is here.
+80014024	%c%2d/%2d/%2d
+800a8384	Morn
+800a8388	Noon
+800a838c	Eve
+800a8390	Night
+800a8394	Ideology
+800a839c	Domain
+800a83a0	Money
+800a83ac	Koku
+80014070	Demote to councillor
+80014064	Demote to retainer
+8001407c	Raise to house elder
+800a83b4	Sonnō
+800a83bc	Kōgi
+800a83c4	Sabaku
+80014088	Swap with whom?
+800140a0	What now?
+800140c8	Appoint whom as councillor?
+800140b0	Appoint whom as house elder?
+800a83cc	%4d men
+800a83d4	Tr%3d
+800140e0	Change which item?
+800140f8	No one is eligible.
+80014120	"Ishin no Arashi" Help
+800a83fc	L
+80014134	 Previous
+80014140	Tri: Contents
+80014150	Cross: Resume
+800a8404	R
+80014160	 Next topic
+80015798	Cross button: back to game.

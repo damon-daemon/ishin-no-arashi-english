@@ -1,0 +1,81 @@
+8001bf68	Is this all right?
+8001c27c	Sound Test
+8001c28c	Please LOAD!
+8001c2a0	MAP %2d  SE %3d
+8001c2b8	NOTE %3d  FINE %3d
+8001c2d4	LOAD OK!
+8001c7b0	Checking the Memory Card...
+8001c7fc	-
+800a8578	x
+800a8580	=
+8001c99c	%c%2d/%2d/%2d
+8001ca78	Hmm, I feel cleansed in spirit.
+800a85d4	Confirm
+8001ca94	Enter\n%s?
+8001caac	Leave the town?
+8001ccb8	This place seems to teach kendō
+8001ccc4	.
+8001ccdc	Let me train a little.
+8001ccf4	There is nothing more to learn here.
+8001cd14	I haven't enough money. I'll come back later.
+800a8614	Globe
+8001ce1c	Pistol
+800a8640	This is the 
+8001ce34	 school, it seems.
+800a8648	.
+8001ce48	Let me study a little.
+8001ce60	There is nothing more to learn here.
+8001ce80	I haven't enough money. I'll come back later.
+8001cebc	No troops to command.
+8001ced8	Troop Orders
+8001cef0	%s 2nd
+8001cee4	%s 1st
+800a8654	Deploy
+800a864c	Wait
+8001cefc	Dismiss this comrade?
+8001cf14	No figures to give orders to.
+8001cf30	Which will you view?
+800a8668	Owari
+800a8670	Kuwana
+8001cf44	No figures.
+8001cf54	No castles.
+8001cfdc	Trust Given
+8001cfec	Trust Held
+8001cffc	Trusted by
+8001d00c	no one.
+8001d01c	Trusts no
+8001d02c	one.
+8001d03c	Your own figure
+8001d04c	gives no trust.
+800a8694	%3d ryō
+8001d06c	Not enough Stamina.
+8001d080	Oh! This gleam is genuine!
+8001d0a0	How much?
+8001d0b0	%3d ryō in all. The toil was worth it!
+8001d0d4	Whoa! A cave-in!
+8001d0ec	Ow, ow... What rotten luck.
+8001d114	All that effort wasted...
+8001d130	Wait, what is this?
+8001d14c	%3d ryō. I was lucky to find even that.
+8001d170	There was nothing.
+8001d184	But next time I will find some.
+8001d1a4	You cannot meet the Emperor or shōgun.
+8001d1c4	Your rank is too low. Come back later.
+8001d1e4	I have nothing to say to your ideology.
+800a86b0	%s
+800a86b8	Aim %s
+800a86c0	Vis%4d
+8001d7e8	-dono, I would like to hear your views.
+8001d830	Hmm. I am sorry, but I cannot agree with your opinion.
+8001d808	Hmm. Your words have moved me deeply.
+8001d868	A pity. Another time, I hope.
+800a86c8	Result
+800a86d0	 heard 
+8001d8a8	 and was swayed.
+800a86d4	Vision
+800a86e4	+
+800a86e0	-
+800a86ec	Sonnō
+800a86f4	Kōgi
+800a86fc	Sabaku
+8001d890	 and was unmoved.

@@ -1,0 +1,36 @@
+8001b130	18%d/%d/%d 
+800a846c	Morn
+800a8470	Noon
+800a8474	Eve
+800a8478	Night
+8001b140	Data error
+8001b14c	Not enough space
+8001b158	No data
+8001b164	Memory Card not recognised.
+8001b184	Reading Memory Card information...
+800a8488	-
+800a848c	+
+800a8498	Result
+800a84a0	Sabaku
+800a84a8	Kōgi
+800a84b0	Sonnō
+800a84b8	Vision
+800a84c0	Learning
+800a84c8	Martial
+8001b324	Now, how did I fare today?
+8001b340	Hmm, how could I, of all people...
+8001b358	I seem to have gained a little.
+8001b374	Not bad, if I say so myself.
+8001b38c	Perhaps the sword is not for me.
+8001b3b4	I really must train every day.
+8001b3cc	Perhaps I am a genius.
+800a84d4	>
+800a84d8	<
+800a84e0	%2d yrs
+800a84e8	Vi
+800a84f0	St
+800a84f4	Le
+800a84f8	Sp
+800a84fc	Ma
+800a8500	Mo
+800a8504	It

@@ -1,0 +1,100 @@
+80019950	Train your Martial at a town dōjō. For Vision, either meet someone of high Vision who shares your Kōgi ideology, or visit the Dutch scholars in Ōsaka and Edo.
+8001990c	Also, comrades won by trust persuasion will serve you faithfully, my lord.
+800198f8	I see. Understood.
+800198d0	So Chōshū has finally jumped the gun...
+800198c4	Hitotsubashi-dono.
+800198a4	Why, if it isn't Oguri-dono.
+8001987c	Chōshū's outrage gives us both a headache.
+80019830	Indeed. After this incident, pressure from the powers is certain. What is to be done...?
+800197e8	To restore the shogunate's authority, why not go about the world preaching your views?
+800197c0	Preach the Sabaku ideology to the world...?
+80019794	Just so. You would persuade people to the ideology.
+8001974c	You seem to have ample funds. What remains is to build up your Vision, Learning and Martial.
+80019738	But how?
+800196e4	For Martial, a town dōjō; for Vision and Learning, I suggest visiting the Dutch scholars' houses in Edo.
+800196bc	More comrades make persuasion easier.
+8001969c	Much obliged. I shall do so.
+8001963c	Curse Chōshū! Because of them the shogunate's authority wavers, and the Western powers pile on the pressure. What is to be done?
+800195e4	My lord, to lose heart here would shame the House of Aizu. You must support the main Tokugawa house and the shogunate, even at the cost of your life.
+800195a8	That is true, but... what are we to do, Tanomo?
+80019530	Preach your views to the world, my lord. Spread the Sabaku ideology, and turn the hearts of the people toward the shogunate, so that its authority is restored.
+8001951c	Hm, ideology persuasion, is it?
+800194d8	Also, mind your funds. If they run dry, you can do nothing.
+800194b8	Where am I to raise funds?
+80019490	A lucky strike at a mine is quickest, I think.
+80019470	Is there anything else to keep in mind?
+8001944c	For persuasion you also need Vision and Learning.
+8001942c	Where can I learn those?
+80019400	Visit the Dutch scholars' houses in Ōsaka, I would say.
+800193f0	Ōsaka, is it?
+800193ac	And do not forget to gain comrades through trust persuasion, men who will serve you faithfully.
+800193a0	Understood.
+80019358	Chōshū does nothing but defy the shogunate. How are we to deal them heaven's punishment?
+80019308	Kondō-san, not only Chōshū but everyone who makes light of the shogunate ought to be dealt with.
+800192b0	Yes. Those who babble about sonnō jōi or the Union of Court and Shogunate must be shown the true power of the shogunate.
+8001924c	Two ways. One: go about persuading people to the Sabaku spirit. Two: deal heaven's punishment to the anti-shogunate faction and show the shogunate's power.
+80019218	Heaven's punishment may suit me better than persuasion.
+800191cc	One last thing: funds matter in all you do, and studies too, for persuasion.
+80019190	Understood. Either way, funds, studies and Martial are all vital.
+8001ad94	Saigō Takamori
+8001ad88	Katsura Kogorō
+8001ad7c	Yoshida Shōin
+8001ad70	Sakamoto Ryōma
+8001ad64	Katsu Kaishū
+8001ad58	Shimazu Nariakira
+8001ad4c	Hitotsubashi Yoshinobu
+8001ad40	Matsudaira Katamori
+8001ad34	Ii Naosuke
+8001ad28	Takasugi Shinsaku
+8001ad1c	Matsudaira Yoshinaga
+8001ad10	Kondō Isami
+8001b56c	Saigō Takamori
+8001b560	Katsura Kogorō
+8001b554	Yoshida Shōin
+8001b548	Sakamoto Ryōma
+8001b53c	Katsu Kaishū
+8001b530	Shimazu Nariakira
+8001b524	Hitotsubashi Yoshinobu
+8001b518	Matsudaira Katamori
+8001b50c	Ii Naosuke
+8001b500	Takasugi Shinsaku
+8001b4f4	Matsudaira Yoshinaga
+8001b4e8	Kondō Isami
+8001b110	Save to which
+8001b0fc	slot?
+8001b0d4	Up to 5 files can
+8001b0c0	be saved to the
+8001b0ac	Memory Card.
+8001b098	Up/Down: Select
+8001b084	Circle: Confirm
+8001b070	Cross: Cancel
+8001b05c	Load which
+8001b048	Save to this
+8001b034	Load this
+8001b020	Saving the data
+8001b00c	now...
+8001aff8	Cutting the power or
+8001afe4	pulling the Memory
+8001afd0	Card while saving
+8001afbc	may stop the data
+8001afa8	saving correctly.
+8001af94	Do not turn off the
+8001af80	power while this
+8001af6c	message is
+8001af58	displayed.
+8001af44	Loading the data
+8001af30	Data was
+8001af1c	saved correctly.
+8001af08	Data was
+8001aef4	loaded correctly.
+8001aee0	not saved correctly.
+8001aecc	Please try
+8001aeb8	again.
+8001aea4	not loaded correctly.
+8001ae90	Data already
+8001ae7c	exists.
+8001ae68	Overwrite the
+8001ae54	data?
+8001ae40	The Memory Card
+8001ae2c	was removed.
+8001ae18	Please reinsert it.

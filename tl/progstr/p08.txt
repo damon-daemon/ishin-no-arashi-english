@@ -1,0 +1,77 @@
+80012cdc	I am content that you understand.
+80012cc4	You find me wanting?
+80012ca4	In my hands, you'll fall at once.
+80012c84	Why? Why is this?
+80012c5c	It seems you grasp my true intent.
+80012c30	It seems I still lack training. I take my leave!
+80012c04	What a pleasant day it has been.
+80012bd8	Hmm. How can I make you feel my zeal...?
+80012bb4	My sincerity got through, it seems.
+80012b98	You don't understand me?
+80012b70	Ho ho ho, here's to our friendship.
+80012b4c	You needn't dislike me so.
+80012b30	There's no need for that face.
+80012afc	Ah, I'm glad. Talking with you was truly good.
+80012ad4	Did I say something wrong?
+80012abc	You understood, then.
+80012aac	Hmm, botched it.
+80012a84	From now on, come to me with anything.
+80012a64	What did I do wrong...?
+80012a3c	Ha ha ha, is that all you've got?
+80012a0c	A fine talker. I was quite drawn in.
+800129e8	Green youth! Go and learn about life!
+800129b4	A man of promise. I hope we stay on close terms.
+800129a0	Return when ready.
+8001298c	I am deeply moved.
+80012970	I cannot trust you at all.
+80012954	Let me call you sensei.
+80012924	What a boor. You should polish yourself.
+80012908	I am deeply moved.
+800128d8	Dear, dear, what a trying fellow. Train yourself!
+800128b0	A splendid man! I am smitten.
+8001289c	Return when ready.
+80012874	By all means, let us talk again.
+80012860	Never come back.
+8001284c	My life is yours.
+8001281c	I'd like to see more sincerity from you.
+800127f4	You have real promise.
+800127dc	Not worth talking to.
+800127b4	I understand you perfectly.
+8001279c	You lack training.
+8001277c	You are a most interesting man.
+80012768	Return when ready.
+80012748	Amazing! I've fallen for you.
+80012720	But what on earth was he???
+800126fc	Hmm, he's not a bad sort at all.
+800126d8	Well, well, I've become famous.
+8001269c	What is happening? Somehow I am drawn to this man...
+80013bcc	Question Card (Discussion Card)\nPlayable when a topic is shown or the\nopponent plays an Answer card.\nRed excites, blue calms, yellow holds steady.
+80013b54	Answer Card (Discussion Card)\nPlayable when the opponent plays a\nQuestion card.\nRed excites, blue calms, yellow holds steady.
+80013ac4	Claim Card (Discussion Card)\nPlayable when a topic is shown or the\nopponent plays a Rebuttal card.\nRed excites, blue calms, yellow holds steady.
+80013a4c	Rebuttal Card (Discussion Card)\nPlayable when the opponent plays a\nClaim card.\nRed excites, blue calms, yellow holds steady.
+800139dc	Table Flip Card (Counter Card)\nBreaks off the persuasion at the cost of 40 Stamina.\nThe persuasion has no effect.
+80013998	Mind Reader Card (Special Card)\nLets you see the opponent's current hand.
+8001393c	Revenge Card (Counter Card)\nMakes the card the opponent just played count as played by you.
+800138d0	Sake Card (Special Card)\nIntoxicates the opponent for 3 turns.\nA drunk opponent's feelings turn unstable and they are weak at mashing.
+80013890	Mash Card (Counter Card)\nDecides that turn's contest by button mashing.
+80013824	Ah! Card (Special Card)\nDistracts the opponent: discard and redraw up to 3 cards without using Spirit.
+800137b8	Aaah! Card (Special Card)\nDistracts the opponent: discard and redraw up to 5 cards without using Spirit.
+80013758	Ignore Card (Counter Card)\nIgnores the discussion card just played and lets the turn pass.
+800136cc	Pun Card (Special Card)\nA poor joke drains the opponent's Spirit.\nSometimes it amuses them instead and restores their Spirit.
+80013684	Meditation Card (Special Card)\nPlay a mini-game to restore Spirit.
+80013618	Meal Card (Special Card)\nEat to restore Stamina.\nStamina is not restored if you are persuading outdoors.
+8001358c	Double Card (Special Card)\nDiscussion cards played that turn can only be played as identical pairs.\nTakes effect from the opponent's next play.
+80013508	Stomachache Card (Special Card)\nGives the opponent a stomachache: no cards for 3 turns.\nVoid if they hold a Medicine Case card.
+80013478	Medicine Case Card (Special Card)\nNegates a Stomachache card played against you.\nIf held in hand, it is used automatically when the opponent plays Stomachache.
+80013438	Extra Time Card (Special Card)\nAdds 3 turns to the turns remaining.
+800133b8	Shapeshift Card (Counter Card)\nWorks as any discussion card.\nWhen played, it turns into whichever card suits the moment.
+80013338	Vigour Card (Special Card)\nRestores Spirit to the maximum at the cost of 40 Stamina.\nOnly one may appear per persuasion.
+800a822c	's attack
+800a8224	's bombardment
+800a821c	's charge
+80013ccc	's call to surrender
+80013cbc	 was wiped out.
+80013ca0	 agreed to surrender.
+80013c84	 ignored the call to surrender.
+80013c74	 surrendered.
+80013c5c	We yield, to our shame.

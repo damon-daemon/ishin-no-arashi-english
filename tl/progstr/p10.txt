@@ -1,0 +1,109 @@
+80015780	Figure "Move" Command
+80015750	Moves the figure.\nThe movement range is displayed.
+80015738	Choose where to move
+800156e0	Select a destination point within the range and press the Circle button.\nPress the Cross button to cancel.
+800156c8	Figure "Attack" Command
+80015690	Attacks another figure.\nA figure inside a castle cannot be attacked.
+80015678	Choose whom to attack
+80015624	Select a target from the list of figures you can attack and press the Circle button.\nPress the Cross button to cancel.
+8001560c	Figure "Persuade" Command
+80015590	Persuade another figure to change their ideology or to win their trust. The persuasion range is displayed.\nMeeting someone may also raise your Vision.
+80015578	Choose whom to persuade
+80015510	Select the point of a figure within the persuasion range and press the Circle button.\nPress the Cross button to cancel.
+800154f0	Figure "Persuade" - "Persuade" Command
+800154b8	Persuade another figure to make them a comrade or to change their ideology.
+8001548c	Figure "Persuade" - "Persuade" - "Ideology" Command
+80015444	Ideology persuasion, to change someone's ideology.\nUse it on figures of a different ideology.
+80015418	Figure "Persuade" - "Persuade" - "Trust" Command
+800153d4	Trust persuasion, to win someone's trust.\nUse it on figures of the same ideology.
+800153b4	Figure "Persuade" - "Meet" Command
+80015370	Meet another figure to raise your Vision.\nThe meeting range is displayed.
+80015358	Choose whom to meet
+800152f8	Select the point of a figure within the meeting range and press the Circle button.\nPress the Cross button to cancel.
+800152e0	Figure "Info" Command
+800152a0	Look up all sorts of information: figures, trust, domain troops, domains, the map of power and more.
+80015288	Figure "Orders" Command
+80015230	Give orders to comrades and domain troops. Dismiss a comrade, or set domain troops to "Deploy" or "Wait".
+80015210	Figure "Orders" - "Domain Troops" Command
+800151dc	Decide whether domain troops "Deploy" or "Wait".
+800151c4	Choose Wait / Deploy
+80015164	Select the unit to give orders to with the cursor. Each press of the Circle button switches between "Wait" and "Deploy".
+80015144	Figure "Orders" - "Comrade" Command
+80015118	Dismisses a figure who is your comrade.
+800150f8	Choose a comrade to dismiss
+800150a8	Select the comrade to dismiss with the cursor and press the Circle button. Press the Cross button to cancel.
+8001508c	Figure "Special" Command: Port
+80015058	Travel to another port.\nThe fare is 20 ryō.
+8001503c	Figure "Special" Command: Mine
+80015004	Search for gold in the mine.\nProspecting requires at least 40 Stamina.
+80014fe8	Figure "Special" Command: Village
+80014fac	Use the doctor or the inn.\nYou can also buy local goods.
+80014f90	Figure "Special" Command: Castle
+80014f40	Persuade or meet people.\nIn your own castle, you can also see the doctor in the inner palace and take lessons in studies and the martial arts.
+80014f24	Figure "Special" Command: Eatery
+80014ecc	Have a meal to restore Spirit and Stamina.\nA meal costs 5 to 10 ryō.
+80014eb0	Figure "Special" Command: Inn
+80014e64	Stay at an inn to restore Spirit and Stamina.\nThe fee is 25 ryō.
+80014e48	Figure "Special" Command: Doctor
+80014de8	See a doctor to restore Spirit and Stamina.\nTreatment costs around 50 ryō.
+80014dcc	Figure "Special" Command: Gambling Den
+80014d8c	Try your hand at gambling.\nWhether you win or lose is down to luck.
+80014d70	Figure "Special" Command: Pleasure Quarter
+80014d24	Enjoy the company of geisha to restore Spirit.\nThe fee ("flower money") is 30 ryō.
+80014d04	Figure "Special" Command: Fencing Dōjō
+80014cc0	Practise swordsmanship to raise your Martial.\nA lesson costs 3 ryō.
+80014ca4	Figure "Special" Command: Studies
+80014c68	Study to raise your Learning.\nTuition costs 3 ryō.
+80014c48	Figure "Special" Command: Foreign Trading House
+80014c14	Trade with foreigners and buy expensive foreign goods.
+80014bf8	Figure "Special" Command: Merchant House
+80014bd0	Sell the local goods you bought in villages.
+80014bbc	"System" Command
+80014b84	Save your progress in the game and adjust settings such as the BGM.
+80014b70	"Help" Command
+80014b14	Explains the Figure, Special, Domain Government and Domain Troop commands.
+80014afc	Domain Troops "Move" Command
+80014acc	Moves domain troops. The movement range is displayed.
+80014ab4	Choose where to move the troops
+80014a60	Select a destination point within the range and press the Circle button. Press the Cross button to cancel.
+80014a48	Domain Troops "Attack" Command
+80014a0c	Attacks other domain troops. A list of troops you can attack is displayed.
+800149b8	Select a target from the list of troops you can attack and press the Circle button.\nPress the Cross button to cancel.
+80014998	Domain Troops "Attack" - "Normal" Command
+80014980	Makes a normal attack.
+80014960	Domain Troops "Attack" - "Bombard" Command
+800148f4	Bombards with cannon. It does the most damage to the enemy troops, but bombarding lowers your troops' Arms.
+800148d4	Domain Troops "Attack" - "Charge" Command
+80014898	Sends the troops charging. The greater your advantage in soldiers over the enemy, the more effective it is.
+80014878	Domain Troops "Attack" - "Call to Surrender" Command
+80014824	Urges the enemy to surrender. The greater your advantage over them in soldiers and unit ability, the likelier it is to succeed.
+8001480c	Domain Troops "Info" Command
+800147e0	Look up information on domains, domain troops, the balance of power and more.
+800147c4	Domain Troops "Special" Command: Port
+800147ac	Travel to another port.
+80014794	Domain Troops "Intercept" Command
+80014770	Meet an attack from other domain troops with a counterattack.
+80014758	Domain Troops "Defend" Command
+80014734	Defend against an attack from other domain troops.
+80014728	Carry out domain government
+8001469c	Domain government can be carried out at the end of each month. To carry it out, select "Yes" and press the Circle button.\nTo skip it, select "No" and press the Circle button.
+8001468c	Raise koku
+800145fc	Enter the sum to spend on raising koku.\nUse left / right on the directional buttons to choose a digit and up / down to change it. When the sum is set, press the Circle button.
+800145ec	Raise Sympathy
+8001455c	Enter the sum to spend on raising Sympathy.\nUse left / right on the directional buttons to choose a digit and up / down to change it. When the sum is set, press the Circle button.
+80014548	Reinforce 1st Unit soldiers
+800144bc	Enter the number of soldiers to add to the 1st Unit.\nUse left / right on the directional buttons to choose a digit and up / down to change it. When the number is set, press the Circle button.
+800144a8	Reinforce 2nd Unit soldiers
+8001441c	Enter the number of soldiers to add to the 2nd Unit.\nUse left / right on the directional buttons to choose a digit and up / down to change it. When the number is set, press the Circle button.
+8001440c	Strengthen Arms
+8001437c	Enter the sum to spend on raising Arms.\nUse left / right on the directional buttons to choose a digit and up / down to change it. When the sum is set, press the Circle button.
+80014368	Train the 1st Unit
+800142e4	To train the 1st Unit, select "Yes" with the directional buttons and press the Circle button. To skip training, select "No" and press the Circle button.
+800142d0	Train the 2nd Unit
+8001424c	To train the 2nd Unit, select "Yes" with the directional buttons and press the Circle button. To skip training, select "No" and press the Circle button.
+80014240	Make appointments
+800141c4	To make appointments, select "Yes" with the directional buttons and press the Circle button. To skip them, select "No" and press the Circle button.
+800141ac	Change a house elder or councillor
+8001416c	Select the house elder or councillor to replace with the cursor and press the Circle button.
+80016b1c	First time on a ship, sir?
+80016ac4	Thought so. It's written all over your face.\nWell then, allow me to teach you the ropes.

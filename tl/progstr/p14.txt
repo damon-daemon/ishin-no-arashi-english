@@ -1,0 +1,80 @@
+8001ab14	So, Saigō-don, are you finally going to step out into the world?
+8001aadc	Hm. I would like to, but where should I begin...
+8001aaa0	With ideology persuasion, I should say. Go about the country and persuade people of the Sonnō cause.
+8001aa5c	Ideology persuasion, is it? For persuasion, Vision, Learning and Martial are what count, if I remember right.
+8001a9fc	Just so. Build Vision and Learning at a Dutch scholar's house in Ōsaka or Edo, and train your Martial at a fencing dōjō in town.
+8001a9cc	And winning comrades by trust persuasion matters too, as I recall.
+8001a9bc	Quite right.
+8001a9a4	And what about money, now?
+8001a984	Strike it rich at some mine or other.
+8001a960	Understood. Then let the unifying of the ideology begin!
+8001a938	We did it! At last we've carried out jōi!
+8001a8e0	Kogorō, do not let your guard down. The Western powers will surely come back for revenge. Do not take the enemy lightly.
+8001a8b4	Quite so, my lord. The question is what comes next.
+8001a84c	Kogorō, you do care about the country, do you not? Spread that feeling far and wide, and gather others who share it.
+8001a824	But how am I to spread it?
+8001a7f8	Spread your views through the country by ideology persuasion.
+8001a7e4	Ideology persuasion, is it?
+8001a7b4	But persuasion requires Vision, Learning and Martial.
+8001a794	I am confident of my Martial.
+8001a764	So you are. You need only build up Vision and Learning.
+8001a72c	I am confident of my Learning too, from studying at Yoshida Shōin-sensei's school.
+8001a704	Hm. Your Learning is nearly at its peak.
+8001a6d4	Where should I go to build Vision and Learning?
+8001a6ac	At a Dutch scholar's house in Ōsaka or Edo.
+8001a69c	Understood.
+8001a65c	Mind your money. Without it you can do nothing.
+8001a628	Heh, as for money, I'll strike it rich at some mine, you'll see.
+8001a5ec	That's the spirit. And do not forget to make comrades.
+8001a5d4	Understood. Well then...
+8001a588	This strike against the foreigners was truly satisfying. It did my heart good.
+8001a544	Shinsaku, do not take comfort in that. The powers will surely take their revenge.
+8001a52c	Yes. But...
+8001a4a8	We have no time. Go about the land winning it over to the Sonnō ideology. Heed what I tell you now, and you can persuade anyone in the country.
+8001a488	First, make sure you have plenty of money.
+8001a45c	How am I to raise it?
+8001a438	Find a mine and strike it rich.
+8001a400	Next is persuasion, which requires Vision, Learning and Martial.
+8001a3c4	For Vision and Learning, go to Ōsaka or Edo and visit a Dutch scholar's house.
+8001a380	Train your Martial at a fencing dōjō in town. And do not forget to make comrades.
+8001a354	Understood. Then I shall do my best and be on my way.
+8001a324	Those Chōshū fools! What is the hurry?
+8001a2f8	Well, Chōshū must be in a fluster about one thing and another.
+8001a284	But this ruins the shogunate's face before the powers, and the jōi faction will have its way. Incidents like this will break out everywhere, mark my words.
+8001a25c	Ryōma, now is your time to act.
+8001a248	Me?
+8001a1d8	Ryōma, you have a charm that draws people, so you ought to go all over Japan preaching your idea of the Union of Court and Shogunate.
+8001a1b0	You think up some mighty things, Takechi-san.
+8001a14c	Yes. If shogunate and Court join forces, they can beat even the Western powers. Preach that to the people.
+8001a120	Understood. But how do I go about it?
+8001a0b4	First, raise funds by trading goods, which you're good at. If that falls short, find a mine and strike it rich.
+8001a094	Leave the money to me.
+8001a04c	The next point is important. Listen: to persuade people you need Vision, Learning and Martial.
+8001a01c	Your Martial is ample, but you lack Vision and Learning.
+80019ffc	Where can I learn those?
+80019fc4	I think a Dutch scholar's house in Edo or Ōsaka would do.
+80019fac	Understood, Takechi-san.
+80019f8c	What a thing to do, that Chōshū!
+80019f60	Getting so worked up is bad for your health, Katsu-san.
+80019efc	But what Chōshū pulled is dirty, isn't it? It leaves the shogunate's face before the powers in tatters.
+80019eb4	Well, why don't you persuade the whole country with the Kōgi ideology and bring it together?
+80019e8c	Persuade the whole country? Easy to say.
+80019e10	I'm betting you can do it, Katsu-san. Unify the nation's opinion, and Court and shogunate will join into a strong government the powers can't beat.
+80019df0	Hmph, I'll take the bait, just this once.
+80019dc4	You know it yourself, Katsu-san: money matters.
+80019d84	I know. I mean to strike it rich at some mine.
+80019d44	That's Katsu-san for you. And Vision, Learning and Martial?
+80019cfc	For Vision, I hear there are Dutch scholars in Edo, so I mean to try there.
+80019cd0	Right, and they say you can build Learning there too.
+80019cb0	For Martial, a town dōjō in Edo will do.
+80019c48	If you know that much, there's nothing more to say. One last thing: make comrades, and unifying opinion gets easier. Well, good luck.
+80019c28	Leave it to me. See you.
+80019bfc	The age of the shogunate is nearly over, is it not, Nakane-dono?
+80019bbc	What weak-kneed lament is this? And from the Chief Political Councillor, no less!
+80019b6c	No, the shogunate is shamed and the day the powers come for revenge is near. What is to be done?
+80019afc	Nothing remains but to spread the Kōgi ideology of Union of Court and Shogunate. Go about the country with ideology persuasion and fill it with that cause.
+80019ac8	Understood. I shall do all I can to persuade.
+80019a60	But mind your funds. Without them you can do nothing. And these are dangerous times, so do not neglect your Martial training.
+80019a3c	Where can I raise funds?
+800199f4	You could earn by trading goods, but striking it rich at a mine is the quicker way.
+800199d8	And Vision and Martial?
