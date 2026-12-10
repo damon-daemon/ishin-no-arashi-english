@@ -55,6 +55,7 @@ BAR, DOM_BASE = 0x80042464, 0x800a8ddc   # Info > Domain gauge (value, max: 50 p
 BAR_X = 0x40                  # gauge column: labels from x+0xe ("Sympathy" ends x+0x3e), numbers at x+0x5c;
                               # the gauges are halved (25 px)
 ORD = 0x800a7ef8              # unit ordinals "1st" / "2nd" (4 bytes each)
+CANVAS_LAST = 240 - 12        # lowest pen y whose 12 px glyph stays on the 320x240 text canvas (vwf.py)
 GRID_W = 54                   # new game grid names (0x80050f20): x+0x2a .. the next column's pillar
 
 
@@ -137,7 +138,16 @@ def listing(space):
         ('ori', 't3', 't3', DOMTITLE & 0xffff),
         ('b', 'ui_limcall'),
         ('addiu', 't2', 'zero', PANEL_W),
+        # a line below the canvas (pen y > CANVAS_LAST) is left out: the VWF hook clips its own glyphs
+        # there, but 0x80041ef8 ends with a full-width space drawn by the game's 12x12 path, which does
+        # not clip; rows past y 239 are FONT.DAT RAM (0x800e2c00: the VWF hook), so a list that runs
+        # off the window (figures list, 5th entry) overwrote the hook and the game hung
         'ui_list:',
+        ('lui', 't9', hi(PEN_Y)),
+        ('lw', 't0', lo(PEN_Y), 't9'),
+        ('nop',),
+        ('sltiu', 't0', 't0', CANVAS_LAST + 1),
+        ('beqz', 't0', 'ui_lskip'),
         ('lui', 't3', DOMTITLE2 >> 16),
         ('lui', 't2', 'hi:ui_sel'),
         ('lw', 't2', 'lo:ui_sel', 't2'),       # in the person-select dialog: SEL_W
@@ -160,6 +170,9 @@ def listing(space):
         ('nop',),
         ('jr', 'ra'),
         ('addiu', 'sp', 'sp', 0x18),
+        'ui_lskip:',
+        ('jr', 'ra'),
+        ('nop',),
         # surname above the given name (one-line rows of 32 px with little width)
         'ui_stack:',
         ('addiu', 'sp', 'sp', -0x20),
