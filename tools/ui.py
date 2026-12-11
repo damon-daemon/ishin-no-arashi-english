@@ -11,7 +11,11 @@ the word-wrap check).
   panel    map status panel 0x800436xx-0x80043dxx: the bottom line has 86 px (x+4 .. the ideology bar at
            x+0x5a): the title is left out when domain + title do not fit; the 思想 label is not drawn
            (the bar stays)
-  list     figures list 0x80042050 (domain + title, ideology at x+0x72): the same limit, 80 px
+  list     figures list 0x80042050 (domain + title, ideology): the ideology right-aligned to end at
+           window x + 138 (at x+0x72 "Sonnō" ended at the right margin: the game's wrap check moved
+           the pen to a new line, every later row drifted 14 px, 5 rows ran off the canvas = crash,
+           issue #1); domain + title up to 4 px before it; Info > Figures rows at a fixed y (portrait
+           y + 3) instead of after the last row's pen
   sel      person-select dialog ("Whom?", 0x8006a770) line 2 uses the same line: there 68 px, the
            ideology at window x + 103 (x + 0x72 left it 24 px: "Sabak|u" wrapped to x 0)
   select   new game person select (0x80050508, 0x800508xx): domain + title 80 px, age moved right
@@ -48,6 +52,14 @@ LIST_W = 80                   # figures list (0x80042050): pen x+0x1e .. ideolog
 SEL_W = 68                    # person-select dialog (0x8006a770, "Whom?"): text box x+31 .. x+138;
 SEL_IDEO = 103                # domain + title to 68 px, the ideology at x+103 ("Sabaku" 35 px; was x+0x72)
 FIGLINE = 0x80042050          # figures-list line: domain + title, ideology at window x + 0x72
+STANCE = 0x8002a1b4           # person a0's stance: 0 / 1 / 2 = the strings at STANCE_STR + 8 * n
+STANCE_STR = 0x800a8330       # Sonnō, Kōgi, Sabaku (8 bytes each)
+FIG_IDEO_END = 138            # figure lists: the ideology right-aligned to end at window x + 138 (the
+                              # Japanese 2 kanji at x+0x72 ended there; right margin 320 = x+144: the
+                              # game's wrap check moves the pen to a new line when x + 6 > 320 after any
+                              # character, "Sonnō" at x+0x72 ended at 320: each row drifted 14 px and
+                              # 5 rows ran off the canvas = crash, issue #1)
+IDEO_GAP = 4                  # at least this much between the title and the ideology
 PLACE_ROOM = 34               # panel date line: place name at x+0x68 ends by x+138 (seen: pixels past
                               # it are hidden by the frame; right margin x+144 = 320): "Kagoshima" was
                               # cut to "Kagosh"
@@ -155,6 +167,66 @@ def listing(space):
         ('bnez', 't2', 'ui_limcall'),
         ('addiu', 't2', 'zero', SEL_W),
         ('addiu', 't2', 'zero', LIST_W),
+        ('b', 'ui_limcall'),
+        ('nop',),
+        # figure lists (0x80042050, a0 = person record): domain + title up to the ideology, which
+        # ui_ideo right-aligns to window x + FIG_IDEO_END (the person-select dialog keeps SEL_W)
+        'ui_flist:',
+        ('lui', 't9', hi(PEN_Y)),               # below the canvas: left out (as ui_list, PR #2)
+        ('lw', 't0', lo(PEN_Y), 't9'),
+        ('nop',),
+        ('sltiu', 't0', 't0', CANVAS_LAST + 1),
+        ('beqz', 't0', 'ui_lskip'),
+        ('lui', 't2', 'hi:ui_sel'),
+        ('lw', 't2', 'lo:ui_sel', 't2'),
+        ('nop',),
+        ('bnez', 't2', 'ui_list'),
+        ('nop',),
+        ('addiu', 'sp', 'sp', -0x18),
+        ('sw', 'ra', 0x10, 'sp'),
+        ('sw', 'a0', 0x14, 'sp'),
+        ('jal', STANCE),
+        ('lbu', 'a0', 0, 'a0'),
+        ('lw', 'a0', 0x14, 'sp'),
+        ('lw', 'ra', 0x10, 'sp'),
+        ('andi', 'v0', 'v0', 0xff),
+        ('sltiu', 't0', 'v0', 3),
+        ('beqz', 't0', 'ui_list'),
+        ('addiu', 'sp', 'sp', 0x18),
+        ('sll', 'v0', 'v0', 3),
+        ('lui', 't1', STANCE_STR >> 16),
+        ('ori', 't1', 't1', STANCE_STR & 0xffff),
+        ('or', 't4', 'ra', 'zero'),
+        ('jal', 'ui_width'),                    # t2 = width of the string at t1
+        ('addu', 't1', 't1', 'v0'),
+        ('or', 'ra', 't4', 'zero'),
+        ('lui', 't9', hi(DOM_BASE)),
+        ('lh', 't0', lo(DOM_BASE), 't9'),
+        ('lui', 't9', hi(PEN_X)),
+        ('lw', 't1', lo(PEN_X), 't9'),
+        ('sll', 't0', 't0', 3),
+        ('addiu', 't0', 't0', FIG_IDEO_END - IDEO_GAP),
+        ('subu', 't0', 't0', 't2'),
+        ('subu', 't2', 't0', 't1'),             # limit = ideology x - gap - pen x
+        ('lui', 't3', DOMTITLE2 >> 16),
+        ('b', 'ui_limcall'),
+        ('ori', 't3', 't3', DOMTITLE2 & 0xffff),
+        # t2 = pixels of the VWF string at t1 (clobbers t1, t3, v0, t8)
+        'ui_width:',
+        ('lui', 't8', 'HI_W'),
+        ('or', 't2', 'zero', 'zero'),
+        'ui_wloop:',
+        ('lbu', 't3', 0, 't1'),
+        ('nop',),
+        ('beqz', 't3', 'ui_wdone'),
+        ('addu', 'v0', 't8', 't3'),
+        ('lbu', 'v0', 'LO_W20', 'v0'),
+        ('addiu', 't1', 't1', 1),
+        ('b', 'ui_wloop'),
+        ('addu', 't2', 't2', 'v0'),
+        'ui_wdone:',
+        ('jr', 'ra'),
+        ('nop',),
         'ui_limcall:',
         ('addiu', 'sp', 'sp', -0x18),
         ('sw', 'ra', 0x10, 'sp'),
@@ -332,19 +404,30 @@ def listing(space):
         ('nop',),
         ('jr', 'ra'),
         ('addiu', 'sp', 'sp', 0x18),
-        # the figures-list line's ideology print (pen x = window x + 0x72 set just before)
+        # the figures-list line's ideology print (pen x = window x + 0x72 set just before): at window
+        # x + SEL_IDEO in the person-select dialog, else right-aligned to end at window x + FIG_IDEO_END
         'ui_ideo:',
         ('lui', 't1', 'hi:ui_sel'),
         ('lw', 't1', 'lo:ui_sel', 't1'),
         ('lui', 't9', hi(PEN_X)),
-        ('beqz', 't1', 'ui_igo'),
+        ('beqz', 't1', 'ui_iright'),
         ('lw', 't0', lo(PEN_X), 't9'),
         ('nop',),
         ('addiu', 't0', 't0', SEL_IDEO - 0x72),
-        ('sw', 't0', lo(PEN_X), 't9'),
-        'ui_igo:',
         ('j', PRINT),
+        ('sw', 't0', lo(PEN_X), 't9'),
+        'ui_iright:',
+        ('or', 't4', 'ra', 'zero'),
+        ('jal', 'ui_width'),
+        ('or', 't1', 'a0', 'zero'),
+        ('or', 'ra', 't4', 'zero'),
+        ('lui', 't9', hi(PEN_X)),
+        ('lw', 't0', lo(PEN_X), 't9'),
         ('nop',),
+        ('addiu', 't0', 't0', FIG_IDEO_END - 0x72),
+        ('subu', 't0', 't0', 't2'),
+        ('j', PRINT),
+        ('sw', 't0', lo(PEN_X), 't9'),
         # panel date line: the time of day (space + print), then remember where it ended
         'ui_tod:',
         ('addiu', 'sp', 'sp', -0x18),
@@ -447,7 +530,7 @@ SITES = {
     0x80043d50: (0x0c00b4cd, None),          # jal 0x8002d334 (panel 思想 label)
     0x80041f5c: (0x0c00b4cd, 'ui_dom'),      # 0x80041ef8: domain
     0x80041f7c: (0x0c00b4cd, 'ui_ttl'),      # 0x80041ef8: title
-    0x80042060: (0x0c0107be, 'ui_list'),     # jal 0x80041ef8 (figures list line)
+    0x80042060: (0x0c0107be, 'ui_flist'),    # jal 0x80041ef8 (figures list line: up to the ideology)
     0x80046a10: (0x0c0107be, 'ui_list'),     # appointments (domain government): candidate rows, x 0xa8,
     0x80046bb8: (0x0c0107be, 'ui_list'),     # ideology at 0xfc ("Satsuma CouncilloSabaku")
     0x80050568: (0x0c0107be, 'ui_list'),     # new game person select: domain + title (x 0x78)
@@ -482,6 +565,11 @@ SITES = {
 }
 # other words: (original, new)
 WORDS = {
+    # figure lists: each row's text at its portrait's y + 3 (the pen moved on from where the last row
+    # ended: a wrap pushed all later rows down, 5 rows ran past the canvas = crash, issue #1)
+    0x80042318: (0x8c638d6c, 0x2663ffef),    # Info > Figures: y = s3 (next portrait y) + 3 - 0x14
+                                             # (the 2-row list at 0x800430b4 does the same; not seen
+                                             # in game, left as it is: ui_ideo no longer wraps)
     0x80050574: (0x340200b4, 0x340200cc),    # person select: age at x 0xcc (was 0xb4)
     0x80024134: (0x341000a8, 0x341000a6),    # attack banner: right column x 0xa6 (was 0xa8 / 0xb2)
     0x80024154: (0x341000b2, 0x341000a6),
