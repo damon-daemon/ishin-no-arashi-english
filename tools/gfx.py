@@ -685,10 +685,16 @@ def card_dat(cv, tl):
         v = Canvas(cv.head[512 * k:512 * k + 512] + bytes(cv.px), cv.w)
         v.px = cv.px
         views.append(v)
-    for key, (col, y0, pal, (a, b, c, d)) in CARD_KANJI.items():
+    card_letters(views, tl, CARD_KANJI)
+
+
+def card_letters(views, tl, cards, x0=0, ys=None):
+    """The kanji of `cards` (CARD_KANJI entries) redrawn; the block starts at x0, ys maps card y."""
+    for key, (col, y0, pal, (a, b, c, d)) in cards.items():
         if key not in tl:
             continue
-        v, ox = views[pal], CARD_W * col
+        v, ox = views[pal], x0 + CARD_W * col
+        y0 = (ys or {}).get(y0, y0)
         box = (ox + a, y0 + b, ox + c, y0 + d)
         ink = {(x, y) for y in range(box[1], box[3] + 1) for x in range(box[0], box[2] + 1)
                if card_ink(key, v.get(x, y))}
@@ -703,6 +709,33 @@ def card_dat(cv, tl):
             w = box[2] - box[0] + 1
             draw(Rotated(v, box[0], box[1], w), (0, 0, box[3] - box[1], w - 1), tl[key], colour, None,
                  cap=9.0, bold=0.14, sharp=0.5, min_condense=0.7, min_cap=5.5)
+
+# MAINETC.DAT holds the same 16 cards, pixel for pixel, at x 376 (y 101 study, 149 backs, 197 dōjō),
+# shown with MAINETC's own palette (teal / red backs: the cards laid out after a lesson, issue #4).
+# The backs are redrawn there with MAINETC's palette (copied, the CARD.DAT redraw's inpainted background
+# would turn dark under it; in game this screen uses yet another, teal CLUT: seen); the numeral cards are copied from the redrawn CARD.DAT (indices the redraw brings in
+# that the original rows never use -> the nearest used colour, in CARD.DAT's palette for the row).
+CARD_COPY_X = 376
+CARD_COPY_Y = {96: 101, 144: 149, 192: 197}
+
+
+def mainetc_cards(me, tl, card_old, card_new):
+    card_letters([me, me, me], tl, {k: v for k, v in CARD_KANJI.items() if v[1] == 144},
+                 CARD_COPY_X, CARD_COPY_Y)
+    for y0, pal in ((96, 1), (192, 2)):
+        rows = range(y0, y0 + CARD_H)
+        used = {card_old.idx(x, y) for y in rows for x in range(6 * CARD_W)}
+        pals = Canvas(card_new.head[512 * pal:512 * pal + 512] + bytes(512), card_new.w).pal
+        near = {}
+        for y in rows:
+            for x in range(6 * CARD_W):
+                i = card_new.idx(x, y)
+                if i not in used:
+                    if i not in near:
+                        near[i] = min(used, key=lambda j: sum((a - b) ** 2 for a, b in
+                                                              zip(pals[j][:3], pals[i][:3])))
+                    i = near[i]
+                me.put(CARD_COPY_X + x, CARD_COPY_Y[y0] + y - y0, i)
 
 # ---------------------------------------------------------------- FGTPARTS.DAT (652 wide, 1024 B head)
 
@@ -774,10 +807,13 @@ def load_tl():
 def apply(file_fn):
     """{iso path: new bytes} of the graphics files with English; file_fn(path) -> clean bytes."""
     tl = load_tl()
-    files = {}
+    files, cvs = {}, {}
     for path, fn in ITEMS.items():
-        cv = Canvas(file_fn(path), WIDTH[path], HEAD.get(path, 512))
+        cvs[path] = cv = Canvas(file_fn(path), WIDTH[path], HEAD.get(path, 512))
         fn(cv, tl)
+    card = 'DAT1/CARD.DAT'
+    mainetc_cards(cvs['DAT1/MAINETC.DAT'], tl, Canvas(file_fn(card), WIDTH[card], HEAD[card]), cvs[card])
+    for path, cv in cvs.items():
         if cv.data() != file_fn(path):
             files[path] = cv.data()
     return files
